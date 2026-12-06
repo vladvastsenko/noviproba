@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarkastus Site · User guide</title>
+<link rel="canonical" href="https://vladi.fi/tarkastus/site/manual/en/">
+<link rel="stylesheet" href="manual.css">
+<script>
+(() => {
+  const language = new URLSearchParams(location.search).get("lang");
+  if (language !== null) {
+    const supported = ["en", "fi", "ru"].includes(language) ? language : "en";
+    location.replace(supported + "/" + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<main>
+<div class="hero"><p class="eyebrow">Tarkastus Site · Android</p>
+<h1>Tarkastus Site user guide</h1>
+<p>Choose a guide language. For other interface languages, the guide is available in English.</p>
+<nav class="languages" aria-label="Guide language">
+<a href="en/" lang="en">English</a>
+<a href="fi/" lang="fi">Suomi</a>
+<a href="ru/" lang="ru">Русский</a>
+</nav>
+</div>
+<a href="/tarkastus/">Tarkastus Suite</a>
+</main>
+</body>
+</html>
