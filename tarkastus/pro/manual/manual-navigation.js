@@ -1,103 +1,128 @@
 const labels = {
   "bg": [
     "Съдържание",
-    "Език на ръководството"
+    "Език на ръководството",
+    "Начало"
   ],
   "cs": [
     "Obsah",
-    "Jazyk příručky"
+    "Jazyk příručky",
+    "Na úvodní stránku"
   ],
   "da": [
     "Indhold",
-    "Vejledningens sprog"
+    "Vejledningens sprog",
+    "Forside"
   ],
   "de": [
     "Inhalt",
-    "Sprache des Handbuchs"
+    "Sprache des Handbuchs",
+    "Startseite"
   ],
   "el": [
     "Περιεχόμενα",
-    "Γλώσσα οδηγού"
+    "Γλώσσα οδηγού",
+    "Στην αρχική"
   ],
   "en": [
     "Contents",
-    "Guide language"
+    "Guide language",
+    "Home"
   ],
   "es": [
     "Índice",
-    "Idioma de la guía"
+    "Idioma de la guía",
+    "Inicio"
   ],
   "et": [
     "Sisukord",
-    "Juhendi keel"
+    "Juhendi keel",
+    "Avaleht"
   ],
   "fi": [
     "Sisällys",
-    "Oppaan kieli"
+    "Oppaan kieli",
+    "Etusivu"
   ],
   "fr": [
     "Sommaire",
-    "Langue du guide"
+    "Langue du guide",
+    "Accueil"
   ],
   "hr": [
     "Sadržaj",
-    "Jezik priručnika"
+    "Jezik priručnika",
+    "Na početnu"
   ],
   "hu": [
     "Tartalom",
-    "Az útmutató nyelve"
+    "Az útmutató nyelve",
+    "A kezdőlapra"
   ],
   "is": [
     "Efnisyfirlit",
-    "Tungumál handbókar"
+    "Tungumál handbókar",
+    "Á forsíðu"
   ],
   "it": [
     "Indice",
-    "Lingua della guida"
+    "Lingua della guida",
+    "Home"
   ],
   "lt": [
     "Turinys",
-    "Vadovo kalba"
+    "Vadovo kalba",
+    "Pradžia"
   ],
   "lv": [
     "Saturs",
-    "Rokasgrāmatas valoda"
+    "Rokasgrāmatas valoda",
+    "Sākumlapa"
   ],
   "nb": [
     "Innhold",
-    "Språk for veiledningen"
+    "Språk for veiledningen",
+    "Forside"
   ],
   "pl": [
     "Spis treści",
-    "Język instrukcji"
+    "Język instrukcji",
+    "Strona główna"
   ],
   "pt": [
     "Índice",
-    "Idioma do manual"
+    "Idioma do manual",
+    "Página inicial"
   ],
   "ro": [
     "Cuprins",
-    "Limba ghidului"
+    "Limba ghidului",
+    "La pagina principală"
   ],
   "ru": [
     "Содержание",
-    "Язык руководства"
+    "Язык руководства",
+    "На главную"
   ],
   "sk": [
     "Obsah",
-    "Jazyk príručky"
+    "Jazyk príručky",
+    "Na úvodnú stránku"
   ],
   "sl": [
     "Kazalo",
-    "Jezik priročnika"
+    "Jezik priročnika",
+    "Na začetno stran"
   ],
   "sv": [
     "Innehåll",
-    "Guidens språk"
+    "Guidens språk",
+    "Startsida"
   ],
   "uk": [
     "Зміст",
-    "Мова посібника"
+    "Мова посібника",
+    "На головну"
   ]
 };
 (() => {
@@ -130,7 +155,8 @@ const labels = {
     selected = clean((new URLSearchParams(location.search).get('lang') || saved || 'en').toLowerCase());
     if (!Object.hasOwn(data, selected)) selected = 'en';
     const d = data[selected];
-    const [contents, language] = labels[selected];
+    const [contents, language, home] = labels[selected];
+    document.querySelector(".guide-home span:last-child").textContent = home;
     document.documentElement.lang = selected;
     document.title = 'Tarkastus Pro — ' + d.ui[0];
     by('heading').textContent = d.ui[0];
@@ -155,9 +181,9 @@ const labels = {
       by('pro-current').replaceChildren(...Array.from(a.children, n => n.cloneNode(true)));
     });
     const cloud = ['en','fi','sv','nb','da','et','lv','lt','ru','fr','es','it','de','pl'].includes(selected) ? selected : 'en';
-    document.querySelectorAll('.guide-footer a, .guide-brand').forEach(a => {
+    document.querySelectorAll('.guide-footer a, .guide-brand, .guide-home').forEach(a => {
       const url = new URL(a.href);
-      url.searchParams.set('lang', url.pathname === '/tarkastus/manual/' ? (cloud === 'nb' ? 'no' : cloud) : selected);
+      url.searchParams.set('lang', url.pathname === '/tarkastus/manual/' ? (cloud === 'nb' ? 'no' : cloud) : (url.pathname === '/tarkastus/' && selected === 'nb' ? 'no' : selected));
       a.href = url.href;
     });
     try { localStorage.setItem('tarkastus-pro-language', selected); } catch {}
