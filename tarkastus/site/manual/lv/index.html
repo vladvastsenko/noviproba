@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=lv">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=lv">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Rokasgrāmatas valoda: </span><i class="site-flag" data-flag="lv" aria-hidden="true"></i><span>Latviešu</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Rokasgrāmatas valoda: </span><i class="site-flag" data-flag="lv" aria-hidden="true"></i><span>Latviešu</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Rokasgrāmatas valoda">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Lietotāja rokasgrāmata</h1>
 <p>No pirmā būvprojekta līdz nodošanai: kā pārvaldīt būvlaukumu, sagatavot dokumentus un aizsargāt savus datus lietotnē Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Saturs</a><a href="#start">Izveidojiet pirmo būvprojektu</a><a href="#pdf">Priekšskatiet, saglabājiet un kopīgojiet dokumentus</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Saturs</h2>
 <ol>
 <li><a href="#start">Izveidojiet pirmo būvprojektu</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Konts, piekļuve un palīdzība</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Izveidojiet pirmo būvprojektu</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Izveidojiet pirmo būvprojektu</h2>
 <ol>
 <li>Pirmo reizi atverot Site, izvēlieties lietotnes valodu un pieskarieties pogai Turpināt. Lokālās funkcijas var izmantot viesa režīmā, neveidojot kontu.</li>
 <li>Atveriet sadaļu Klienti un pievienojiet pasūtītāju un kontaktinformāciju. Sadaļā Projekti izveidojiet projektu, atlasiet pasūtītāju un ievadiet objekta adresi.</li>
 <li>Sākumekrānā atlasiet aktīvo projektu. Pirms katra jauna ieraksta saglabāšanas pārbaudiet tam norādīto projektu, īpaši tad, ja pārslēdzaties starp objektiem.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Personas dati un valoda</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Personas dati un valoda</h2>
 <p>Iestatījumi atrodami zem zobrata ikonas augšējā labajā stūrī. Sadaļā Personas dati ievadiet vai labojiet vārdu, tālruņa numuru un e-pasta adresi, pēc tam saglabājiet. Lietotnes valodu mainiet saskarnes valodas iestatījumā.</p>
 <p>PDF iestatījumos var pievienot amata nosaukumu, parakstu, logotipu, galveni un kājeni. Izvēlieties, ko iekļaut dokumentā un kur izvietot logotipu, pēc tam pārbaudiet priekšskatījumu. Ar roku uzzīmēts paraksts ir attēls, nevis digitālais paraksts.</p>
 <p>Valodu izvēlieties eksportēšanas dialogā. Mainīsies dokumenta lauku apzīmējumi, taču jūsu ierakstītās piezīmes netiks tulkotas un jau saglabāts PDF nemainīsies.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Lietojiet kalendāru un atgādinājumus</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Lietojiet kalendāru un atgādinājumus</h2>
 <p>Sākumekrāna kalendārā redzams viens mēnesis. Virs tā tiek rādīti tikai šodienas notikumi. Mēnesi pārslēdziet ar bultām. Pieskarieties datumam, lai atvērtu vai pievienotu notikumu. Kalendārā var parādīties arī atbalstītie projektu termiņi. Lai iestatītu atgādinājumu, atveriet attiecīgo ierakstu.</p>
 <p>Notikumam norādiet nosaukumu, datumu un laiku. Ieslēdziet Atgādinājums un norādiet, cik minūtes pirms sākuma vēlaties saņemt paziņojumu. Ievadiet 0, lai paziņojumu saņemtu sākuma brīdī. Saglabājiet notikumu un pēc pieprasījuma atļaujiet Android paziņojumus. Ja tie ir bloķēti, atveriet kalendāra paziņojumu iestatījumus vai Android izvēlni Iestatījumi → Lietotnes → Tarkastus Site → Paziņojumi.</p>
 <p class="warning">Ja jūsu lietotnes versijā ir pieejami precīzi atgādinājumi, atļaujiet tos Android sadaļā Modinātāji un atgādinājumi. Bez šīs atļaujas Android var nosūtīt paziņojumu vēlāk. Pirms paļaujaties uz atgādinājumiem būvlaukumā, izveidojiet pārbaudes notikumu dažas minūtes uz priekšu un bloķējiet ekrānu.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Kārtojiet būvdarbu žurnālu</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Kārtojiet būvdarbu žurnālu</h2>
 <ol>
 <li>Atveriet Dienasgrāmata, atlasiet projektu un izveidojiet ierakstu par pareizo datumu. Pēc vajadzības norādiet, kas bija objektā, paveiktos darbus, piegādes, pārtraukumus un drošības novērojumus.</li>
 <li>Pievienojiet fotoattēlus no kameras vai galerijas. Pirms kopīgošanas pārbaudiet katru attēlu un tā atzīmes. Atzīmes tiek glabātas atsevišķi no sākotnējā attēla.</li>
 <li>Atveriet ar projektu un datumu saistītos ierakstus. Eksportējot žurnālu, var izvēlēties, kurus saistītos datus iekļaut un, ja šāda iespēja ir pieejama, vai rādīt vārdus.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Uzskaitiet darba laiku</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Uzskaitiet darba laiku</h2>
 <p>Vispirms pievienojiet darbinieku un projektu. Sadaļā Darba laika uzskaite ievadiet maiņu manuāli vai palaidiet taimeri atlasītajam darbiniekam un projektam. Pārtraukumos apturiet taimeri uz laiku, pēc tam turpiniet un darba beigās izslēdziet. Pārbaudiet piedāvāto maiņu un saglabājiet to. Taimera izslēgšana vien maiņu nesaglabā.</p>
 <p>Pārbaudiet datumu, sākumu, beigas un pārtraukumu. Nakts maiņai, kas beidzas nākamajā dienā, atlasiet attiecīgo opciju. Lai izvēlētos eksportējamo periodu, izmantojiet darbinieka, projekta un datuma filtrus. Modulis atbalsta PDF un XLSX.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Plānojiet uzdevumus un pārbaudiet darbus</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Plānojiet uzdevumus un pārbaudiet darbus</h2>
 <p>Veidojot uzdevumu, norādiet projektu, datumus un statusu. Vajadzības gadījumā nozīmējiet atbildīgo. Ganta diagrammā var redzēt datumu un atkarību saistību. Kalendārā ierakstīts termiņš neaizstāj būvdarbu plāna pārbaudi.</p>
 <p>Atkārtotām pārbaudēm izveidojiet kontrolsaraksta veidni ar vienu punktu katrā rindā. No veidnes izveidojiet kontrolsarakstu attiecīgajam projektam un atzīmējiet izpildītos punktus.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Pārvaldiet tāmes, izmaiņas un izmaksas</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Pārvaldiet tāmes, izmaiņas un izmaksas</h2>
 <p>Sadaļā Tāmes un piedāvājumi ievadiet izmaksas, daudzumus, vienības, uzcenojumu un PVN. Klienta piedāvājumu skatiet atsevišķi no iekšējās tāmes. Pirms sūtīšanas pārbaudiet valūtu un nodokļu aprēķina pieņēmumus.</p>
 <p>Papilddarbus un izmaiņu darbus reģistrējiet atsevišķi un uzraugiet lēmuma statusu. Lietotne saglabā jūsu ievadīto lēmumu, bet neparaksta to pasūtītāja vietā.</p>
 <p>Sadaļā Objekta ekonomika reģistrējiet ieņēmumus un izdevumus. Čeka fotoattēls var palīdzēt aizpildīt laukus, taču pirms saglabāšanas pārbaudiet katru atpazīto vērtību un izlabojiet kļūdas. Neapvienojiet iepirkumu vērtības ar faktiskajiem finanšu ierakstiem.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Uzskaitiet iepirkumus un krājumus</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Uzskaitiet iepirkumus un krājumus</h2>
 <p>Pievienojiet piegādātāju, izveidojiet iepirkumu pareizajam projektam un reģistrējiet piegādēs pieņemto un noraidīto daudzumu. Pieņemtais daudzums tiek pieskaitīts projekta krājumiem. Sadaļā Krājumu kustība ievadiet sākuma atlikumu, citus saņemtos materiālus vai patēriņu. Pirms reģistrēšanas pārbaudiet materiālu un mērvienību.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Drošība, pieņemšana un garantija</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Drošība, pieņemšana un garantija</h2>
 <p>Sadaļā Būvlaukuma drošība reģistrējiet TR vai MVR novērojumus un novēršamos trūkumus, norādot vietu, termiņu un pievienojot fotoattēlus. Rādītājs ir balstīts uz ievadītajiem novērojumiem un nepierāda atbilstību normatīvajām prasībām. Tūlītēju apdraudējumu novērsiet uz vietas, negaidot lietotnes atgādinājumu.</p>
 <p>Sadaļā Pieņemšana un nodošana pirms pieņemšanas pabeigšanas reģistrējiet trūkumus un to statusu. Sadaļā Garantijas dokumenti norādiet līgumā paredzētos garantijas datumus un reģistrējiet pārbaudes vai pretenzijas.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Priekšskatiet, saglabājiet un kopīgojiet dokumentus</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Priekšskatiet, saglabājiet un kopīgojiet dokumentus</h2>
 <ol>
 <li>Atveriet saglabātu ierakstu vai atlasiet projektu un datumu intervālu attiecīgajā modulī. Izvēlieties PDF darbību un dokumenta valodu pirms faila izveides.</li>
 <li>Priekšskatījumā pārbaudiet projektu, datumus, pielikumus, vārdus, logotipu un parakstu. Izvēlieties Saglabāt vai Kopīgot atkarībā no tā, vai vēlaties gatavo failu paturēt vai nosūtīt.</li>
 <li>Sadaļā Nodošanas dokumentācija pārbaudiet dokumentu sarakstu un atlasiet tikai saņēmējam paredzētos failus. Klienta pakotnei un iekšējam arhīvam ir atšķirīgi mērķi.</li>
 </ol>
 <p class="warning">Nodošanai paredzēts PDF vai ZIP fails ir gatavs eksports, nevis rediģējamu Site ierakstu rezerves kopija. Pirms kopīgošanas pārbaudiet vārdus, fotoattēlus un citu konfidenciālu saturu.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Izveidojiet privātu dublējumu un atjaunojiet datus</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Izveidojiet privātu dublējumu un atjaunojiet datus</h2>
 <p>Atveriet Iestatījumi → Dublēšana un atjaunošana, izveidojiet rezerves kopiju, pēc pieprasījuma iestatiet paroli un saglabājiet failu ārpus lietotnes. Paroli glabājiet atsevišķi drošā vietā. Izveidojiet kopiju pirms atjaunināšanas vai ierīces maiņas. Arī eksportētie PDF, kuri vajadzīgi kā atsevišķi faili, jāsaglabā atsevišķi.</p>
 <p>Atjaunojiet saderīgu Tarkastus Site rezerves kopiju tukšā Site datubāzē, izvēloties Iestatījumi → Atjaunot kopiju. Atlasiet saglabāto failu un pēc pieprasījuma ievadiet paroli. Arhīvs netiek sapludināts ar esošajiem ierakstiem. Nedzēsiet esošos datus tikai atjaunošanas pārbaudei. Pēc atjaunošanas pārbaudiet vismaz vienu projektu, žurnāla ierakstu un pielikumu.</p>
 <p class="warning">Nekad neglabājiet privātu dublējumu koplietotā darba vides mapē. Site dublējumus nevar savstarpēji aizstāt ar Cloud vai Pro dublējumiem.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Kopīgojiet, izmantojot Google disku</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Kopīgojiet, izmantojot Google disku</h2>
 <p>Ja lietotnes versijai un kontam ir Premium piekļuve, atveriet Iestatījumi → Tarkastus Workspace un atlasiet koplietotu mapi ar rakstīšanas tiesībām, ja Android mapju atlasītājs to rāda. Otrs dalībnieks izvēlas to pašu mapi no sava konta, kam ir piekļuve. Vienā ierīcē izvēlieties Publicēt objektu, otrā — Pārlūkot apstiprinātās pakotnes. Darbība Sinhronizēt koplietotos PDF darbojas ar PDF failiem, kas publicēti attiecīgajam Site projektam. Tā nepārskata visus PDF failus diskā un neapvieno lietotņu datubāzes.</p>
 <p>Dažās testa versijās pirms mapju atlasītāja atvēršanas jāievada darba vides ID. Versijā ar tiešu mapes pieslēgumu esošais ID tiek nolasīts no mapes; iepriekš pieslēgta mape var būt jāizvēlas atkārtoti. Ja atlasītājs nerāda Google diska mapes, eksportējiet vai importējiet projekta pakotni manuāli, ja tas ir iespējams, vai kopīgojiet gatavos PDF atsevišķi. Privātus dublējumus neglabājiet tajā pašā Google diska mapē.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Konts, piekļuve un palīdzība</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Konts, piekļuve un palīdzība</h2>
 <p>Lokālajiem ierakstiem un eksportēšanai nav jāpierakstās. Konts un Premium ir nodalīts no lokālā projekta iestatījumiem. Ja versija to atbalsta, tur var pārbaudīt piekļuvi un pārvaldīt kontu. Ja pirkuma noformēšana nav pieejama, šajā versijā nevar aktivizēt maksas abonementu.</p>
 <p>Ja atgādinājums neparādās, pārbaudiet paziņojumu atļauju un atgādinājuma laiku. Ja mape nav redzama, pārbaudiet konta piekļuvi, vai mapi rāda atlasītājs un vai lietotne drīkst tajā rakstīt. Ja atbilstošu koplietotu dokumentu nav, iespējams, projektam vēl nekas nav publicēts. Kamēr novēršat Google diska problēmas, paturiet lokālās kopijas.</p>
+<a class="guide-back" href="#contents">↑ Saturs</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=lv">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=lv">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=lv">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=lv">Tarkastus Pro</a></div></footer>
 </body>
 </html>

@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=cs">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=cs">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Jazyk příručky: </span><i class="site-flag" data-flag="cz" aria-hidden="true"></i><span>Čeština</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Jazyk příručky: </span><i class="site-flag" data-flag="cz" aria-hidden="true"></i><span>Čeština</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Jazyk příručky">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Uživatelská příručka</h1>
 <p>Od založení první stavby až po předání: správa stavby, tvorba dokumentů a ochrana záznamů v Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Obsah</a><a href="#start">Založení první stavby</a><a href="#pdf">Náhled, uložení a sdílení dokumentů</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Obsah</h2>
 <ol>
 <li><a href="#start">Založení první stavby</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Účet, přístup a nápověda</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Založení první stavby</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Založení první stavby</h2>
 <ol>
 <li>Při prvním spuštění aplikace Site vyberte jazyk a klepněte na „Pokračovat“. Místní funkce můžete používat jako host bez založení účtu.</li>
 <li>V části „Zákazníci“ přidejte objednatele a kontaktní údaje. V části „Projekty“ založte projekt, vyberte objednatele a zadejte adresu stavby.</li>
 <li>Na domovské obrazovce vyberte aktivní projekt. Před uložením každého nového záznamu zkontrolujte zobrazený projekt, zejména při přechodu mezi stavbami.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Osobní údaje a jazyk</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Osobní údaje a jazyk</h2>
 <p>Nastavení otevřete ozubeným kolečkem vpravo nahoře. V části „Osobní údaje“ upravte a uložte jméno, telefon a e-mail. Jazyk aplikace změníte nastavením jazyka rozhraní.</p>
 <p>V nastavení PDF lze přidat pracovní pozici, podpis, logo, záhlaví a zápatí. Zvolte, které položky zahrnout, vyberte umístění loga a zkontrolujte náhled. Nakreslený podpis je obrázek, nikoli digitální podpis.</p>
 <p>Jazyk zvolte v dialogu exportu. Změní se popisky dokumentu, nikoli zadané poznámky ani již uložené PDF.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Kalendář a připomínky</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Kalendář a připomínky</h2>
 <p>Kalendář na domovské obrazovce zobrazuje jeden měsíc. Nad ním jsou jen dnešní události. Šipkami změňte měsíc a klepnutím na datum zobrazte nebo přidejte událost. V kalendáři se mohou objevit i podporované termíny projektu; připomínku nastavíte otevřením příslušné položky.</p>
 <p>Zadejte název, datum a čas události, zapněte připomínku a nastavte předstih v minutách. Hodnota 0 znamená připomínku v okamžiku zahájení. Uložte událost a na výzvu povolte oznámení Androidu. Pokud jste je zablokovali, otevřete nastavení oznámení kalendáře nebo Nastavení Androidu → Aplikace → Tarkastus Site → Oznámení.</p>
 <p class="warning">Nabízí-li vaše verze přesné připomínky, povolte je v nastavení Androidu „Budíky a připomínky“. Jinak může oznámení přijít později. Než se na připomínky na stavbě spolehnete, vyzkoušejte událost za několik minut při zamknuté obrazovce.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Vedení stavebního deníku</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Vedení stavebního deníku</h2>
 <ol>
 <li>Otevřete „Deník“, vyberte projekt a vytvořte záznam pro správný den. Podle potřeby zapište přítomné osoby, provedené práce, dodávky, přerušení a poznatky k bezpečnosti.</li>
 <li>Přidejte fotografie z fotoaparátu nebo galerie. Před sdílením prohlédněte každý snímek a jeho značky. Značky se ukládají odděleně od původní fotografie.</li>
 <li>Otevřete související záznamy pro projekt a datum. Při exportu deníku vyberte, které související údaje zahrnout a zda zobrazit jména, pokud je to možné.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Evidence pracovní doby</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Evidence pracovní doby</h2>
 <p>Nejprve přidejte pracovníka a projekt. V evidenci pracovní doby zadejte směnu ručně nebo spusťte časovač pro vybraného pracovníka a projekt. O přestávce jej pozastavte, poté obnovte a na konci zastavte. Zkontrolujte navrženou směnu a uložte ji: pouhým zastavením časovače se směna neuloží.</p>
 <p>Zkontrolujte datum, začátek, konec a přestávku. U noční směny vyberte možnost ukončení následující den. Pro export období použijte filtry pracovníka, projektu a data. Modul nabízí PDF a XLSX.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Plánování úkolů a kontrola prací</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Plánování úkolů a kontrola prací</h2>
 <p>Při vytváření úkolů zadejte projekt, data a stav. Podle potřeby přiřaďte odpovědnou osobu. V Ganttově diagramu zkontrolujte termíny a vazby. Termín v kalendáři nenahrazuje kontrolu plánu prací.</p>
 <p>Pro opakované kontroly vytvořte šablonu kontrolního seznamu (jedna položka na řádek) a z ní vytvořte seznam pro příslušný projekt. Položky označujte po splnění.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Rozpočty, změny a náklady</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Rozpočty, změny a náklady</h2>
 <p>V části „Rozpočty a nabídky“ zadejte náklady, množství, jednotky, přirážku a DPH. Nabídku pro objednatele zobrazte odděleně od interního rozpočtu. Před odesláním ověřte měnu a použité daňové předpoklady.</p>
 <p>Vícepráce nebo změněné práce evidujte samostatně a sledujte stav rozhodnutí. Aplikace zaznamená vámi zadané rozhodnutí; nepodepisuje je za objednatele.</p>
 <p>V části „Ekonomika stavby“ evidujte příjmy a výdaje. Fotografie účtenky může pomoci s vyplněním polí, před uložením však ověřte a případně opravte každý rozpoznaný údaj. Hodnotu nákupů a skutečné finanční záznamy evidujte odděleně.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Nákupy a zásoby</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Nákupy a zásoby</h2>
 <p>Přidejte dodavatele a vytvořte nákup pro správný projekt. Poté zaznamenejte dodávky včetně přijatého a odmítnutého množství. Přijaté množství se promítne do zásob projektu. V pohybech zásob zadejte počáteční stav, další příjmy nebo spotřebu. Před uložením ověřte materiál a měrnou jednotku.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Bezpečnost, převzetí a záruka</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Bezpečnost, převzetí a záruka</h2>
 <p>V části bezpečnosti stavby zapisujte pozorování TR nebo MVR a závady vyžadující nápravu, včetně místa, termínu a fotografií. Skóre vychází ze zapsaných pozorování a nedokládá soulad s právními předpisy. Při bezprostředním nebezpečí na stavbě jednejte hned a nečekejte na připomínku.</p>
 <p>V části „Převzetí a předání“ před ukončením převzetí zaznamenejte závady a jejich stav. Záruční termíny opište ze smlouvy. Prohlídky nebo reklamace sledujte v záručních dokumentech.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Náhled, uložení a sdílení dokumentů</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Náhled, uložení a sdílení dokumentů</h2>
 <ol>
 <li>Otevřete uložený záznam nebo vyberte projekt a období v příslušném modulu. Zvolte akci PDF a před vytvořením vyberte jazyk dokumentu.</li>
 <li>Prohlédněte náhled. Ověřte projekt, data, přílohy, jména, logo a podpis. Podle účelu zvolte „Uložit“ nebo „Sdílet“, abyste hotový soubor uchovali nebo odeslali.</li>
 <li>U dokumentace k předání zkontrolujte seznam dokumentů a vyberte pouze soubory určené příjemci. Balíček pro zákazníka a interní archiv slouží odlišným účelům.</li>
 </ol>
 <p class="warning">PDF nebo předávací ZIP je hotový export, nikoli záloha upravitelných záznamů Site. Před sdílením prověřte jména, fotografie a další důvěrné údaje.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Soukromá záloha a obnova</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Soukromá záloha a obnova</h2>
 <p>V Nastavení → Zálohování a obnova vytvořte zálohu, případně nastavte heslo a uložte soubor mimo aplikaci. Heslo uschovejte bezpečně a odděleně. Zálohu udělejte před aktualizací nebo výměnou zařízení. PDF, která potřebujete nezávisle na aplikaci, ukládejte zvlášť.</p>
 <p>V Nastavení → Obnovit zálohu obnovte kompatibilní zálohu Tarkastus Site do prázdné databáze Site. Vyberte uložený soubor a zadejte heslo, pokud jste k tomu vyzváni. Archiv se neslučuje se stávajícími záznamy. Nemažte existující údaje jen kvůli zkoušce obnovy. Po obnovení zkontrolujte alespoň jeden projekt, záznam deníku a přílohu.</p>
 <p class="warning">Pro soukromou zálohu nikdy nepoužívejte sdílenou složku pracovního prostoru. Zálohy Site nejsou zaměnitelné se zálohami Cloud nebo Pro.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Sdílení přes Disk Google</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Sdílení přes Disk Google</h2>
 <p>Má-li daná verze a účet přístup Premium, otevřete Nastavení → Tarkastus Workspace a vyberte sdílenou složku s právem zápisu, pokud ji Android nabízí. Druhý účastník vybere stejnou složku pod svým účtem s přístupem. Na jednom zařízení projekt zveřejněte, na druhém procházejte potvrzené balíčky. Synchronizace sdílených PDF pracuje se soubory zveřejněnými pro daný projekt Site; neprohledává všechna PDF na Disku ani neslučuje databáze aplikací.</p>
 <p>Některé zkušební verze požadují ID pracovního prostoru před otevřením výběru složky. Verze s přímým připojením složky načítá stávající ID ze složky; staré připojení může vyžadovat její opětovný výběr. Pokud Android složky Disku Google nenabízí, použijte ruční export nebo import balíčku projektu, je-li k dispozici, nebo sdílejte hotová PDF samostatně. Pro soukromé zálohy nepoužívejte stejnou složku.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Účet, přístup a nápověda</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Účet, přístup a nápověda</h2>
 <p>Místní záznamy a export nevyžadují přihlášení. Účet a Premium jsou oddělené od nastavení místního projektu. Podle možností verze zde zkontrolujete přístup nebo spravujete účet. Pokud nákup není dostupný, nelze z této verze zapnout placené předplatné.</p>
 <p>Pokud připomínka nepřijde, zkontrolujte oprávnění k oznámením a nastavený čas připomínky. Chybí-li složka, ověřte přístup účtu, její zobrazení ve výběru a právo zápisu. Žádné odpovídající dokumenty mohou znamenat, že pro projekt zatím nebylo nic zveřejněno. Při řešení potíží s Diskem si ponechte místní kopie.</p>
+<a class="guide-back" href="#contents">↑ Obsah</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=cs">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=cs">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=en">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=cs">Tarkastus Pro</a></div></footer>
 </body>
 </html>

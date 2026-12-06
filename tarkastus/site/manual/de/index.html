@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=de">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=de">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Sprache des Handbuchs: </span><i class="site-flag" data-flag="de" aria-hidden="true"></i><span>Deutsch</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Sprache des Handbuchs: </span><i class="site-flag" data-flag="de" aria-hidden="true"></i><span>Deutsch</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Sprache des Handbuchs">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Benutzerhandbuch</h1>
 <p>Vom ersten Bauprojekt bis zur Übergabe: So organisieren Sie Ihre Baustelle, erstellen Unterlagen und sichern Ihre Daten in Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Inhalt</a><a href="#start">Erste Baustelle anlegen</a><a href="#pdf">Dokumentvorschau, Speichern und Teilen</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Inhalt</h2>
 <ol>
 <li><a href="#start">Erste Baustelle anlegen</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Konto, Zugang und Hilfe</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Erste Baustelle anlegen</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Erste Baustelle anlegen</h2>
 <ol>
 <li>Wählen Sie beim ersten Start von Site die Sprache der App und tippen Sie auf „Weiter“. Die lokalen Funktionen stehen Ihnen im Gastmodus ohne Konto zur Verfügung.</li>
 <li>Öffnen Sie „Kunden“ und erfassen Sie den Kunden und seine Kontaktdaten. Legen Sie unter „Projekte“ ein Projekt an, wählen Sie den Kunden aus und geben Sie die Baustellenadresse ein.</li>
 <li>Wählen Sie auf der Startseite das aktive Projekt aus. Prüfen Sie vor dem Speichern bei jedem neuen Eintrag, welches Projekt angezeigt wird, besonders beim Wechsel zwischen Baustellen.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Persönliche Daten und Sprache</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Persönliche Daten und Sprache</h2>
 <p>Über das Zahnrad oben rechts gelangen Sie zu den Einstellungen. Öffnen Sie „Persönliche Daten“, bearbeiten Sie Name, Telefonnummer und E-Mail-Adresse und speichern Sie die Änderungen. Die Sprache der App ändern Sie über die Einstellung für die Oberflächensprache.</p>
 <p>In den PDF-Einstellungen können Sie Position, Unterschrift, Logo sowie Kopf- und Fußzeile hinterlegen. Legen Sie fest, welche Angaben erscheinen sollen, wählen Sie die Logoposition und prüfen Sie die Vorschau. Eine gezeichnete Unterschrift ist ein Bild, keine digitale Signatur.</p>
 <p>Wählen Sie die Sprache im Exportdialog. Dadurch ändern sich die Bezeichnungen im Dokument; Ihre Notizen werden nicht übersetzt und bereits gespeicherte PDFs nicht verändert.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Kalender und Erinnerungen nutzen</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Kalender und Erinnerungen nutzen</h2>
 <p>Der Kalender auf der Startseite zeigt einen Monat. Darüber erscheinen nur die heutigen Termine. Wechseln Sie den Monat mit den Pfeilen und tippen Sie auf ein Datum, um einen Termin anzusehen oder anzulegen. Auch bestimmte Projektfristen können im Kalender erscheinen. Öffnen Sie den betreffenden Eintrag, um die Erinnerung einzustellen.</p>
 <p>Geben Sie Titel, Datum und Uhrzeit ein, aktivieren Sie „Erinnerung“ und legen Sie den Vorlauf in Minuten fest. Mit 0 werden Sie zum Terminbeginn erinnert. Speichern Sie den Termin und erlauben Sie Android-Benachrichtigungen auf Nachfrage. Haben Sie diese blockiert, öffnen Sie die Benachrichtigungseinstellungen des Kalenders oder unter Android „Einstellungen → Apps → Tarkastus Site → Benachrichtigungen“.</p>
 <p class="warning">Unterstützt Ihre Version minutengenaue Erinnerungen, erlauben Sie diese in Android unter „Alarme und Erinnerungen“. Ohne diese Option kann Android die Benachrichtigung später zustellen. Testen Sie vor dem Einsatz auf der Baustelle einen wenige Minuten entfernten Termin bei gesperrtem Bildschirm.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Bautagebuch führen</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Bautagebuch führen</h2>
 <ol>
 <li>Öffnen Sie das „Bautagebuch“, wählen Sie das Projekt und erstellen Sie einen Eintrag für den richtigen Tag. Erfassen Sie bei Bedarf anwesende Personen, ausgeführte Arbeiten, Lieferungen, Unterbrechungen und Sicherheitsbeobachtungen.</li>
 <li>Fügen Sie Fotos über die Kamera oder Galerie hinzu. Prüfen Sie jedes Bild und seine Anmerkungen vor dem Teilen. Markierungen werden getrennt vom Originalbild gespeichert.</li>
 <li>Öffnen Sie die zu Projekt und Datum gehörenden Einträge. Beim Export des Bautagebuchs können Sie die zu übernehmenden Daten und, sofern angeboten, die Anzeige von Namen auswählen.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Arbeitszeit erfassen</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Arbeitszeit erfassen</h2>
 <p>Legen Sie zunächst einen Mitarbeiter und ein Projekt an. Erfassen Sie unter „Zeiterfassung“ eine Schicht von Hand oder starten Sie den Zeitmesser für den gewählten Mitarbeiter und das Projekt. Halten Sie ihn in Pausen an, setzen Sie ihn danach fort und stoppen Sie ihn zum Schluss. Prüfen und speichern Sie den Schichtvorschlag: Allein durch das Stoppen wird keine Schicht gespeichert.</p>
 <p>Prüfen Sie Datum, Beginn, Ende und Pause. Wählen Sie bei einer Nachtschicht die Option für ein Ende am Folgetag. Bereiten Sie den Exportzeitraum mit den Filtern nach Mitarbeiter, Projekt und Datum vor. Das Modul bietet PDF- und XLSX-Export.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Aufgaben planen und Arbeiten prüfen</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Aufgaben planen und Arbeiten prüfen</h2>
 <p>Erstellen Sie Aufgaben mit Projekt, Terminen und Status. Weisen Sie bei Bedarf eine verantwortliche Person zu. Das Gantt-Diagramm zeigt den Zusammenhang zwischen Terminen und Abhängigkeiten. Ein Termin im Kalender ersetzt nicht die Prüfung des Arbeitsplans.</p>
 <p>Legen Sie für wiederkehrende Prüfungen eine Checklisten-Vorlage an, mit einem Punkt pro Zeile. Erstellen Sie daraus eine Checkliste für das entsprechende Projekt und haken Sie erledigte Punkte ab.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Kostenvoranschläge, Änderungen und Kosten verwalten</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Kostenvoranschläge, Änderungen und Kosten verwalten</h2>
 <p>Erfassen Sie unter „Kostenvoranschläge und Angebote“ Kosten, Mengen, Einheiten, Zuschläge und Mehrwertsteuer. Rufen Sie die Vorschau des Kundenangebots getrennt von der internen Kalkulation auf. Prüfen Sie vor dem Versenden Währung und Besteuerungsgrundlagen.</p>
 <p>Erfassen Sie Zusatz- und Änderungsleistungen getrennt und verfolgen Sie den Entscheidungsstatus. Die App speichert die von Ihnen eingegebene Entscheidung; sie unterschreibt nicht für den Kunden.</p>
 <p>Erfassen Sie Einnahmen und Ausgaben unter „Baustellenfinanzen“. Ein Foto des Belegs kann beim Ausfüllen helfen. Prüfen und korrigieren Sie jedoch jeden erkannten Wert vor dem Speichern. Halten Sie Einkaufswerte und tatsächlich verbuchte Beträge auseinander.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Einkäufe und Materialbestand organisieren</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Einkäufe und Materialbestand organisieren</h2>
 <p>Legen Sie einen Lieferanten an, erfassen Sie den Einkauf für das richtige Projekt und tragen Sie anschließend Lieferungen mit angenommenen und abgelehnten Mengen ein. Angenommene Mengen erhöhen den Projektbestand. Erfassen Sie über Bestandsbewegungen Anfangsbestände, sonstige Zugänge oder Verbrauch. Prüfen Sie vor jeder Buchung Material und Einheit.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Sicherheit, Abnahme und Gewährleistung</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Sicherheit, Abnahme und Gewährleistung</h2>
 <p>Halten Sie unter „Baustellensicherheit“ TR- oder MVR-Beobachtungen und festgestellte Mängel mit Korrekturbedarf, Ort, Frist und Belegfotos fest. Der Kennwert beruht auf den erfassten Beobachtungen und ist kein Nachweis der Rechtskonformität. Reagieren Sie auf akute Gefahren sofort und warten Sie nicht auf eine App-Erinnerung.</p>
 <p>Erfassen Sie unter „Abnahme und Übergabe“ Mängel und deren Status vor Abschluss der Abnahme. Übernehmen Sie die Gewährleistungsfristen aus dem Vertrag und verfolgen Sie Prüfungen oder Forderungen unter „Gewährleistungsunterlagen“.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Dokumentvorschau, Speichern und Teilen</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Dokumentvorschau, Speichern und Teilen</h2>
 <ol>
 <li>Öffnen Sie einen gespeicherten Eintrag oder wählen Sie im passenden Modul Projekt und Zeitraum. Rufen Sie die PDF-Funktion auf und wählen Sie vor der Erstellung die Dokumentsprache.</li>
 <li>Prüfen Sie in der Vorschau Projekt, Daten, Anlagen, Namen, Logo und Unterschrift. Wählen Sie „Speichern“ oder „Teilen“ bewusst, je nachdem, ob Sie die fertige Datei behalten oder versenden möchten.</li>
 <li>Prüfen Sie bei den Übergabeunterlagen das Dokumentenverzeichnis und wählen Sie nur die für den Empfänger vorgesehenen Dateien. Kundenpaket und internes Archiv dienen unterschiedlichen Zwecken.</li>
 </ol>
 <p class="warning">Ein PDF oder Übergabe-ZIP ist ein fertiger Export, keine Sicherung bearbeitbarer Site-Daten. Prüfen Sie Namen, Fotos und andere vertrauliche Angaben vor der Weitergabe.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Private Sicherung erstellen und wiederherstellen</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Private Sicherung erstellen und wiederherstellen</h2>
 <p>Erstellen Sie unter „Einstellungen → Sicherung und Wiederherstellung“ eine Sicherung, vergeben Sie bei Aufforderung ein Passwort und speichern Sie die Datei außerhalb der App. Bewahren Sie das Passwort getrennt und sicher auf. Legen Sie vor einer Aktualisierung oder einem Gerätewechsel eine Kopie an. Speichern Sie auch exportierte PDFs, die unabhängig von der App verfügbar bleiben sollen, separat.</p>
 <p>Stellen Sie unter „Einstellungen → Sicherung wiederherstellen“ eine kompatible Sicherung von Tarkastus Site in einer leeren Site-Datenbank wieder her. Wählen Sie die gespeicherte Datei und geben Sie bei Aufforderung das Passwort ein. Das Archiv wird nicht mit vorhandenen Einträgen zusammengeführt. Löschen Sie bestehende Daten nicht allein für einen Wiederherstellungstest. Prüfen Sie anschließend mindestens ein Projekt, einen Tagebucheintrag und eine Anlage.</p>
 <p class="warning">Verwenden Sie für private Sicherungen niemals einen freigegebenen Arbeitsbereichsordner. Site-Sicherungen sind nicht mit Sicherungen von Cloud oder Pro austauschbar.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Über Google Drive teilen</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Über Google Drive teilen</h2>
 <p>Wenn App-Version und Konto Premium-Zugriff bieten, öffnen Sie „Einstellungen → Tarkastus-Arbeitsbereich“ und wählen Sie einen freigegebenen Ordner mit Schreibzugriff, sofern die Android-Dateiauswahl diesen anbietet. Der andere Teilnehmer wählt denselben Ordner mit seinem eigenen berechtigten Konto. Nutzen Sie auf dem einen Gerät „Projekt veröffentlichen“ und auf dem anderen die Ansicht der veröffentlichten Pakete. Die Synchronisierung freigegebener PDFs berücksichtigt nur die für dieses Site-Projekt veröffentlichten PDFs. Sie durchsucht weder alle PDFs in Drive noch führt sie App-Datenbanken zusammen.</p>
 <p>Manche Testversionen fragen vor der Dateiauswahl nach einer Arbeitsbereichs-ID. Unterstützt die Version die direkte Ordnerverbindung, wird die vorhandene ID aus dem Ordner gelesen. Einen früher verwendeten Ordner müssen Sie unter Umständen erneut auswählen. Bietet die Dateiauswahl keine Google-Drive-Ordner an, exportieren oder importieren Sie Projektpakete, sofern verfügbar, manuell oder teilen Sie fertige PDFs separat. Nutzen Sie für private Sicherungen nicht denselben Drive-Ordner.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Konto, Zugang und Hilfe</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Konto, Zugang und Hilfe</h2>
 <p>Für lokale Einträge und Exporte ist keine Anmeldung erforderlich. „Konto und Premium“ ist von den lokalen Projekteinstellungen getrennt. Dort können Sie den Zugriff prüfen und, wenn Ihre Version es unterstützt, das Konto verwalten. Ist die Kaufabwicklung nicht verfügbar, lässt sich in dieser Version kein kostenpflichtiges Abonnement aktivieren.</p>
 <p>Prüfen Sie bei einer ausgebliebenen Erinnerung die Benachrichtigungsberechtigung und den eingestellten Erinnerungszeitpunkt. Fehlt ein Ordner, prüfen Sie den Kontozugriff, die Anzeige in der Dateiauswahl und die Schreibrechte der App. Werden keine passenden freigegebenen Dokumente angezeigt, wurde für das Projekt möglicherweise noch nichts veröffentlicht. Behalten Sie Ihre lokalen Kopien, bis das Drive-Problem behoben ist.</p>
+<a class="guide-back" href="#contents">↑ Inhalt</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=de">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=de">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=de">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=de">Tarkastus Pro</a></div></footer>
 </body>
 </html>

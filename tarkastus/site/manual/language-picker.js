@@ -3,7 +3,7 @@
   if (!picker) return;
   const summary = picker.querySelector('summary');
   const links = [...picker.querySelectorAll('a[data-guide-language]')];
-  const anchor = () => /^#(?:start|profile|calendar|diary|time|plan|cost|stock|safety|pdf|backup|drive|account)$/
+  const anchor = () => /^#(?:contents|start|profile|calendar|diary|time|plan|cost|stock|safety|pdf|backup|drive|account)$/
     .test(location.hash) ? location.hash : '';
   if (document.body.hasAttribute('data-guide-index')) {
     const requested = new URLSearchParams(location.search).get('lang');

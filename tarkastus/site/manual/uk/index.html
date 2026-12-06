@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=uk">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=uk">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Мова посібника: </span><i class="site-flag" data-flag="ua" aria-hidden="true"></i><span>Українська</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Мова посібника: </span><i class="site-flag" data-flag="ua" aria-hidden="true"></i><span>Українська</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Мова посібника">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Посібник користувача</h1>
 <p>Від першого будівельного проєкту до здачі об’єкта: як керувати майданчиком, готувати документи та захищати свої записи в Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Зміст</a><a href="#start">Налаштуйте перший об’єкт</a><a href="#pdf">Переглядайте, зберігайте й поширюйте документи</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Зміст</h2>
 <ol>
 <li><a href="#start">Налаштуйте перший об’єкт</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Обліковий запис, доступ і допомога</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Налаштуйте перший об’єкт</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Налаштуйте перший об’єкт</h2>
 <ol>
 <li>Під час першого запуску Site виберіть мову застосунку й натисніть «Продовжити». Локальні функції можна використовувати в гостьовому режимі без створення облікового запису.</li>
 <li>Відкрийте «Клієнти» й додайте замовника та контактні дані. Відкрийте «Об’єкти», створіть проєкт, виберіть замовника й укажіть адресу об’єкта.</li>
 <li>Виберіть активний проєкт на головному екрані. Перед збереженням кожного нового запису перевіряйте, до якого проєкту він належить, особливо після переходу між об’єктами.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Особисті дані та мова</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Особисті дані та мова</h2>
 <p>Налаштування відкриваються за значком шестерні у верхньому правому куті. Відкрийте «Персональні дані», відредагуйте та збережіть ім’я, номер телефону й електронну адресу. Щоб змінити мову застосунку, скористайтеся параметром мови інтерфейсу.</p>
 <p>У налаштуваннях PDF можна додати посаду, підпис, логотип, верхній і нижній колонтитули. Позначте елементи, які потрібно включити до документа, виберіть розташування логотипа й перевірте попередній перегляд. Намальований підпис є зображенням, а не цифровим підписом.</p>
 <p>Виберіть мову в діалоговому вікні експорту. Це змінить назви полів документа, але не перекладе введені примітки й не змінить уже збережені PDF.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Користуйтеся календарем і нагадуваннями</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Користуйтеся календарем і нагадуваннями</h2>
 <p>Календар на головному екрані показує один місяць. Над ним відображаються лише сьогоднішні події. Змініть місяць стрілками й торкніться дати, щоб переглянути або додати подію. Календар може показувати й ті строки проєкту, для яких передбачено таку функцію; відкрийте відповідний запис, щоб налаштувати нагадування.</p>
 <p>Укажіть назву, дату й час події, увімкніть «Нагадування» та задайте, за скільки хвилин його отримати. Введіть 0, щоб отримати нагадування на початку події. Збережіть і надайте дозвіл на сповіщення, коли Android його запитає. Якщо ви заблокували сповіщення, відкрийте налаштування сповіщень календаря або Налаштування Android → Застосунки → Tarkastus Site → Сповіщення.</p>
 <p class="warning">Якщо у вашій версії є точні нагадування, дозвольте їх у розділі Android «Будильники й нагадування» для точнішого часу спрацювання. Без цього Android може доставити сповіщення пізніше. Перед тим як покладатися на нагадування на об’єкті, перевірте на заблокованому екрані подію, призначену за кілька хвилин.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Ведіть журнал будівельних робіт</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Ведіть журнал будівельних робіт</h2>
 <ol>
 <li>Відкрийте «Щоденник», виберіть проєкт і створіть запис на потрібний день. За потреби зазначте, хто був на об’єкті, які роботи виконано, які поставки отримано, а також перерви й зауваження з безпеки.</li>
 <li>Додайте фото з камери або галереї. Переглядайте кожне зображення та позначки на ньому перед поширенням. Позначки зберігаються окремо від оригіналу.</li>
 <li>Відкрийте пов’язані записи за проєктом і датою. Під час експорту журналу можна вибрати, які пов’язані дані включити та, якщо передбачено, чи показувати імена.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Обліковуйте робочий час</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Обліковуйте робочий час</h2>
 <p>Спочатку додайте працівника й проєкт. У розділі «Облік часу» введіть зміну вручну або запустіть таймер для вибраного працівника й проєкту. Призупиняйте таймер на перерву, відновлюйте роботу після неї, а наприкінці зупиніть його. Перевірте запропоновані дані зміни та збережіть їх: сама зупинка таймера зміну не зберігає.</p>
 <p>Перевірте дату, початок, кінець і перерву. Для нічної зміни виберіть варіант із завершенням наступного дня. За допомогою фільтрів працівника, проєкту й дат підготуйте потрібний період для експорту. Модуль підтримує PDF і XLSX.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Плануйте завдання та перевіряйте роботи</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Плануйте завдання та перевіряйте роботи</h2>
 <p>Створюйте завдання із зазначенням проєкту, дат і статусу. За потреби призначте відповідального. На діаграмі Ґанта видно зв’язок між датами й залежностями завдань. Позначений у календарі строк не замінює перевірку плану робіт.</p>
 <p>Для повторюваних перевірок створіть шаблон контрольного списку (один пункт на рядок), а з нього — список для відповідного проєкту. Позначайте пункти в міру виконання.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Керуйте кошторисами, змінами й витратами</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Керуйте кошторисами, змінами й витратами</h2>
 <p>У розділі «Кошториси та пропозиції» введіть вартість, кількість, одиниці вимірювання, націнку й ПДВ. Перегляньте пропозицію для замовника окремо від внутрішнього кошторису. Перед надсиланням перевірте валюту й параметри оподаткування.</p>
 <p>Окремо фіксуйте додаткові або змінені роботи й відстежуйте статус рішення щодо них. Застосунок зберігає введене вами рішення, але не підписує його від імені замовника.</p>
 <p>У розділі «Економіка об’єкта» обліковуйте доходи та витрати. Фото чека може допомогти заповнити поля, але перед збереженням перечитайте й за потреби виправте кожне розпізнане значення. Не змішуйте вартість закупівель із фактичними фінансовими записами.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Ведіть облік закупівель і запасів</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Ведіть облік закупівель і запасів</h2>
 <p>Додайте постачальника, створіть закупівлю для потрібного проєкту й зареєструйте поставки із зазначенням прийнятої та відхиленої кількості. Прийнята кількість поповнює запас проєкту. Через рух запасів внесіть початковий залишок, інші надходження або витрату матеріалу. Перед реєстрацією руху перевірте матеріал і одиницю вимірювання.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Безпека, приймання та гарантія</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Безпека, приймання та гарантія</h2>
 <p>У розділі «Безпека будівництва» фіксуйте спостереження TR або MVR та зауваження, що потребують усунення, із місцем, строком і підтвердними фото. Оцінка ґрунтується на внесених спостереженнях, а не підтверджує виконання законодавчих вимог. У разі безпосередньої загрози дійте на об’єкті, не чекаючи нагадування від застосунку.</p>
 <p>У розділі «Приймання та передача» зафіксуйте дефекти та їхній статус до завершення приймання. У розділі «Гарантійна документація» запишіть дати гарантії з договору й відстежуйте огляди або гарантійні вимоги.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Переглядайте, зберігайте й поширюйте документи</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Переглядайте, зберігайте й поширюйте документи</h2>
 <ol>
 <li>Відкрийте збережений запис або виберіть проєкт і діапазон дат у відповідному модулі. Виберіть дію для PDF, а перед створенням — мову документа.</li>
 <li>Перевірте в попередньому перегляді проєкт, дати, вкладення, імена, логотип і підпис. Виберіть «Зберегти», щоб залишити файл собі, або «Поділитися», щоб надіслати готовий файл.</li>
 <li>У розділі «Підсумкова документація» перегляньте перелік документів і виберіть лише файли, призначені для отримувача. Пакет для замовника й внутрішній архів мають різне призначення.</li>
 </ol>
 <p class="warning">PDF або ZIP для здачі — це готовий експорт, а не резервна копія записів Site, які можна редагувати. Перед поширенням перевіряйте імена, фото та інші конфіденційні матеріали.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Створіть приватну резервну копію та відновіть дані</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Створіть приватну резервну копію та відновіть дані</h2>
 <p>У розділі Налаштування → Резервне копіювання та відновлення створіть резервну копію, установіть пароль, якщо застосунок його попросить, і збережіть файл за межами застосунку. Зберігайте пароль окремо в безпечному місці. Створюйте копію перед оновленням або переходом на інший пристрій. Потрібні незалежно від застосунку експортовані PDF також зберігайте окремо.</p>
 <p>Відновлюйте сумісну резервну копію Tarkastus Site до порожньої бази даних через Налаштування → Відновити копію. Виберіть файл і введіть пароль, якщо його запитано. Архів не об’єднується з наявними записами. Не очищайте наявні дані лише заради перевірки відновлення. Після відновлення перевірте щонайменше один проєкт, один запис журналу й одне вкладення.</p>
 <p class="warning">Ніколи не використовуйте спільну папку робочого простору для приватної резервної копії. Резервна копія Site не взаємозамінна з копіями Cloud або Pro.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Обмінюйтеся даними через Google Диск</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Обмінюйтеся даними через Google Диск</h2>
 <p>Коли версія та обліковий запис мають доступ Premium, відкрийте Налаштування → Tarkastus Workspace і виберіть спільну папку з правом запису, якщо її показано в системному вікні вибору Android. Інший учасник вибирає ту саму папку зі свого облікового запису, якому надано доступ. На одному пристрої скористайтеся дією «Опублікувати об’єкт», на іншому — «Переглянути підтверджені пакети». «Синхронізувати спільні PDF» працює з PDF, опублікованими для цього проєкту Site; вона не сканує всі PDF на Диску й не об’єднує бази даних застосунків.</p>
 <p>Деякі тестові версії запитують ідентифікатор робочого простору перед відкриттям вікна вибору. У версії з прямим під’єднанням папки наявний ідентифікатор зчитується з неї; раніше під’єднану папку може знадобитися вибрати ще раз. Якщо вікно вибору не пропонує папки Google Диска, скористайтеся ручним експортом або імпортом пакета проєкту, якщо це доступно, або окремо поширюйте готові PDF. Не використовуйте ту саму папку Диска для приватних копій.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Обліковий запис, доступ і допомога</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Обліковий запис, доступ і допомога</h2>
 <p>Для локальних записів і експорту входити до облікового запису не потрібно. Розділ «Обліковий запис і Premium» не залежить від локальних налаштувань проєкту. У ньому можна переглянути доступ або керувати обліковим записом, якщо це підтримує ваша версія. Якщо функція оплати недоступна, у цій версії не можна активувати платну підписку.</p>
 <p>Якщо нагадування не надійшло, перевірте дозвіл на сповіщення та заданий час нагадування. Якщо папки не видно, перевірте доступ облікового запису, наявність папки у вікні вибору й право застосунку записувати до неї. Якщо відповідних спільних документів немає, можливо, для проєкту ще нічого не опубліковано. Зберігайте локальні копії, поки усуваєте проблеми з Диском.</p>
+<a class="guide-back" href="#contents">↑ Зміст</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=uk">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=uk">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=en">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=uk">Tarkastus Pro</a></div></footer>
 </body>
 </html>

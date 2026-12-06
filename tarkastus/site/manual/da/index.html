@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=da">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=da">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Vejledningens sprog: </span><i class="site-flag" data-flag="dk" aria-hidden="true"></i><span>Dansk</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Vejledningens sprog: </span><i class="site-flag" data-flag="dk" aria-hidden="true"></i><span>Dansk</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Vejledningens sprog">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Brugervejledning</h1>
 <p>Fra det første byggeprojekt til afleveringen: sådan styrer du byggepladsen, laver dokumenter og passer på dine oplysninger i Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Indhold</a><a href="#start">Opret din første byggeplads</a><a href="#pdf">Se forhåndsvisning, gem og del dokumenter</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Indhold</h2>
 <ol>
 <li><a href="#start">Opret din første byggeplads</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Konto, adgang og hjælp</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Opret din første byggeplads</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Opret din første byggeplads</h2>
 <ol>
 <li>Første gang du åbner Site, vælger du appens sprog og trykker på Fortsæt. Du kan bruge de lokale funktioner som gæst uden at oprette en konto.</li>
 <li>Åbn Kunder, og tilføj kunden og kontaktoplysningerne. Åbn Projekter, opret et projekt, vælg kunden, og angiv byggepladsens adresse.</li>
 <li>Vælg det aktive projekt på startsiden. Kontrollér projektet på hver ny registrering, før du gemmer, især når du skifter mellem byggepladser.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Personlige oplysninger og sprog</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Personlige oplysninger og sprog</h2>
 <p>Indstillinger findes under tandhjulet øverst til højre. Åbn Personlige oplysninger, ret navn, telefonnummer og e-mailadresse, og gem. Brug indstillingen for grænsefladesprog til at ændre appens sprog.</p>
 <p>I PDF-indstillingerne kan du tilføje stillingsbetegnelse, underskrift, logo, sidehoved og sidefod. Vælg, hvilke oplysninger der skal vises, og hvor logoet skal stå. Kontrollér forhåndsvisningen. En tegnet underskrift er et billede, ikke en digital signatur.</p>
 <p>Vælg sproget i eksportdialogen. Det ændrer felternes betegnelser i dokumentet, men oversætter ikke dine egne noter og ændrer ikke en PDF, du allerede har gemt.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Brug kalenderen og påmindelserne</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Brug kalenderen og påmindelserne</h2>
 <p>Kalenderen på startsiden viser én måned. Kun dagens begivenheder vises ovenover den. Brug pilene til at skifte måned, og tryk på en dato for at se eller tilføje en begivenhed. Frister fra visse projektmoduler kan også vises i kalenderen. Åbn den relevante post for at indstille dens påmindelse.</p>
 <p>Angiv titel, dato og tidspunkt for begivenheden. Slå Påmindelse til, og vælg, hvor mange minutter før start den skal komme. Indtast 0 for at få påmindelsen ved start. Gem, og tillad Android-notifikationer, når du bliver spurgt. Hvis du har blokeret dem, skal du åbne kalenderens notifikationsindstillinger eller Android: Indstillinger → Apps → Tarkastus Site → Notifikationer.</p>
 <p class="warning">Hvis din appversion understøtter præcise påmindelser, kan du tillade dem under Alarmer og påmindelser i Android. Uden den tilladelse kan Android vise påmindelserne senere. Afprøv en begivenhed et par minutter frem i tiden med låst skærm, før du gør dig afhængig af påmindelserne på byggepladsen.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Før byggedagbog</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Før byggedagbog</h2>
 <ol>
 <li>Åbn Dagbog, vælg projektet, og opret en post for den rigtige dag. Notér efter behov, hvem der var på pladsen, udført arbejde, leverancer, afbrydelser og sikkerhedsobservationer.</li>
 <li>Tilføj billeder fra kameraet eller galleriet. Gennemgå hvert billede og dets markeringer, før du deler. Markeringerne gemmes adskilt fra originalbilledet.</li>
 <li>Åbn relaterede registreringer for projektet og datoen. Når du eksporterer dagbogen, kan du vælge, hvilke relaterede oplysninger der skal med, og om navne skal vises, hvis valget findes.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Registrer arbejdstid</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Registrer arbejdstid</h2>
 <p>Tilføj først en medarbejder og et projekt. Under Tidsregistrering kan du indtaste en vagt manuelt eller starte tidtagningen for den valgte medarbejder og det valgte projekt. Sæt tidtagningen på pause i pauserne, fortsæt og stop, når arbejdet er slut. Kontrollér den foreslåede vagt, og gem den. Det er ikke nok bare at stoppe tidtagningen.</p>
 <p>Kontrollér dato, start, slut og pause. Ved en nattevagt skal du vælge den mulighed, der angiver, at vagten slutter næste dag. Brug filtrene for medarbejder, projekt og dato til at vælge perioden til eksport. Modulet kan eksportere til PDF og XLSX.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Planlæg opgaver og følg op på arbejdet</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Planlæg opgaver og følg op på arbejdet</h2>
 <p>Opret opgaver med projekt, datoer og status. Tildel en ansvarlig, hvor det er relevant. Brug Gantt-visningen til at se sammenhængen mellem datoer og afhængigheder. En frist i kalenderen erstatter ikke opfølgning på arbejdsplanen.</p>
 <p>Lav en tjeklisteskabelon med ét punkt pr. linje til tilbagevendende kontroller. Brug skabelonen til at oprette en tjekliste for det rette projekt. Markér punkterne, efterhånden som de afsluttes.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Håndter kalkulationer, ændringer og omkostninger</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Håndter kalkulationer, ændringer og omkostninger</h2>
 <p>Brug Kalkulationer og tilbud til at indtaste omkostninger, mængder, enheder, påslag og moms. Se kundetilbuddet separat fra den interne kalkulation i forhåndsvisningen. Kontrollér valuta og momsforudsætninger før afsendelse.</p>
 <p>Registrer ekstraarbejde og ændrede arbejder særskilt, og følg status på beslutningen. Appen gemmer den beslutning, du indtaster; den underskriver ikke på kundens vegne.</p>
 <p>Registrer indtægter og udgifter under Byggepladsøkonomi. Et billede af en kvittering kan hjælpe med at udfylde felterne, men kontrollér alle aflæste værdier, og ret dem inden lagring. Hold indkøbsværdier og faktiske økonomiposter adskilt.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Hold styr på indkøb og lager</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Hold styr på indkøb og lager</h2>
 <p>Tilføj en leverandør, opret indkøbet for det rigtige projekt, og registrer derefter leverancer med godkendte og afviste mængder. De godkendte mængder tilføjes projektets lager. Brug lagerbevægelser til at registrere startbeholdning, øvrige modtagelser eller forbrug. Kontrollér materiale og enhed, inden du registrerer.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Sikkerhed, aflevering og garanti</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Sikkerhed, aflevering og garanti</h2>
 <p>Registrer TR- eller MVR-observationer og eventuelle forhold, der skal udbedres, under Byggepladssikkerhed. Angiv sted og frist, og vedlæg billeder. Indekset bygger på de registrerede observationer og dokumenterer ikke i sig selv overholdelse af lovkrav. Håndter akut fare på stedet uden at vente på en påmindelse fra appen.</p>
 <p>Brug Aflevering og overdragelse til at registrere mangler og deres status, før godkendelsen afsluttes. Angiv garantidatoer fra kontrakten, og følg op på eftersyn eller reklamationer under Garantidokumenter.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Se forhåndsvisning, gem og del dokumenter</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Se forhåndsvisning, gem og del dokumenter</h2>
 <ol>
 <li>Åbn en gemt post, eller vælg projekt og datointerval i det relevante modul. Vælg PDF-funktionen, og vælg dokumentsprog, før du opretter filen.</li>
 <li>Kontrollér projekt, datoer, bilag, navne, logo og underskrift i forhåndsvisningen. Vælg Gem eller Del, alt efter om du vil beholde eller sende den færdige fil.</li>
 <li>Gennemgå dokumentoversigten under Afleveringsdokumentation, og markér kun de filer, modtageren skal have. Kundepakken og det interne arkiv har forskellige formål.</li>
 </ol>
 <p class="warning">En PDF- eller ZIP-fil til aflevering er en færdig eksport, ikke en sikkerhedskopi af redigerbare Site-poster. Gennemgå navne, billeder og andre fortrolige oplysninger, før du deler.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Lav en privat sikkerhedskopi, og gendan data</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Lav en privat sikkerhedskopi, og gendan data</h2>
 <p>Gå til Indstillinger → Sikkerhedskopi og gendannelse, opret en kopi, angiv en adgangskode, hvis du bliver bedt om det, og gem filen uden for appen. Opbevar adgangskoden separat et sikkert sted. Lav en kopi inden opdatering eller skift til en anden enhed. Gem også eksporterede PDF-filer separat, hvis du har brug for dem som selvstændige filer.</p>
 <p>Gendan en kompatibel Tarkastus Site-sikkerhedskopi i en tom Site-database via Indstillinger → Gendan kopi. Vælg den gemte fil, og indtast adgangskoden, hvis du bliver bedt om det. Arkivet flettes ikke sammen med eksisterende poster. Slet ikke eksisterende data bare for at teste gendannelse. Kontrollér mindst ét projekt, én dagbogspost og ét bilag bagefter.</p>
 <p class="warning">Brug aldrig en delt arbejdsområdemappe til en privat sikkerhedskopi. Site-sikkerhedskopier kan ikke bruges i stedet for kopier fra Cloud eller Pro.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Del via Google Drev</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Del via Google Drev</h2>
 <p>Når appversionen og kontoen har Premium-adgang, skal du åbne Indstillinger → Tarkastus Workspace og vælge en delt mappe med skriveadgang, hvis Androids mappevælger viser den. Den anden deltager vælger den samme delte mappe med sin egen konto, der har adgang til mappen. Vælg Publicér projekt på den ene enhed og Vis bekræftede pakker på den anden. Synkroniser delte PDF-filer virker med PDF-filer udgivet for det pågældende Site-projekt; funktionen gennemsøger ikke alle PDF-filer i Google Drev og fletter ikke appenes databaser.</p>
 <p>Nogle testversioner beder om arbejdsområdets ID, før mappevælgeren åbnes. I en version med direkte mappeforbindelse læses ID'et fra mappen. En tidligere tilknyttet mappe skal muligvis vælges igen. Hvis mappevælgeren ikke viser mapper i Google Drev, kan du eksportere eller importere en projektpakke manuelt, hvor det understøttes, eller dele færdige PDF-filer separat. Brug ikke den samme mappe i Google Drev til private sikkerhedskopier.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Konto, adgang og hjælp</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Konto, adgang og hjælp</h2>
 <p>Lokale registreringer og eksporter kræver ikke login. Konto og Premium er adskilt fra de lokale projektindstillinger. Her kan du se din adgang eller administrere en konto, når din version understøtter det. Hvis betaling ikke er tilgængelig i versionen, kan du ikke aktivere et betalt abonnement der.</p>
 <p>Hvis en påmindelse udebliver, skal du kontrollere appens notifikationstilladelse og tidspunktet for påmindelsen. Hvis en mappe mangler, skal du kontrollere kontoens adgang, om mappevælgeren viser mappen, og om appen må skrive i den. Hvis der ikke vises delte dokumenter, er der måske endnu ikke udgivet noget for projektet. Behold lokale kopier, mens du fejlsøger Google Drev.</p>
+<a class="guide-back" href="#contents">↑ Indhold</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=da">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=da">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=da">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=da">Tarkastus Pro</a></div></footer>
 </body>
 </html>

@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=lt">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=lt">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Vadovo kalba: </span><i class="site-flag" data-flag="lt" aria-hidden="true"></i><span>Lietuvių</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Vadovo kalba: </span><i class="site-flag" data-flag="lt" aria-hidden="true"></i><span>Lietuvių</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Vadovo kalba">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Naudotojo vadovas</h1>
 <p>Nuo pirmojo statybų projekto iki perdavimo: kaip su „Tarkastus Site“ valdyti statybvietę, rengti dokumentus ir saugoti įrašus.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Turinys</a><a href="#start">Parenkite pirmąjį statybų projektą</a><a href="#pdf">Peržiūrėkite, išsaugokite ir bendrinkite dokumentus</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Turinys</h2>
 <ol>
 <li><a href="#start">Parenkite pirmąjį statybų projektą</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Paskyra, prieiga ir pagalba</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Parenkite pirmąjį statybų projektą</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Parenkite pirmąjį statybų projektą</h2>
 <ol>
 <li>Atidarę „Site“ pirmą kartą, pasirinkite programėlės kalbą ir palieskite Tęsti. Vietinėmis funkcijomis galite naudotis svečio režimu, nesukūrę paskyros.</li>
 <li>Atverkite skiltį Klientai ir pridėkite užsakovą bei kontaktinius duomenis. Skiltyje Projektai sukurkite projektą, pasirinkite užsakovą ir įrašykite objekto adresą.</li>
 <li>Pradiniame ekrane pasirinkite aktyvų projektą. Prieš išsaugodami kiekvieną naują įrašą patikrinkite, kuriam projektui jis priskirtas, ypač kai dirbate keliuose objektuose.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Asmens duomenys ir kalba</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Asmens duomenys ir kalba</h2>
 <p>Nustatymus atversite paspaudę krumpliaračio piktogramą viršuje dešinėje. Atverkite skiltį Asmens duomenys, įrašykite arba pakeiskite vardą, telefono numerį ir el. pašto adresą, išsaugokite. Programėlės kalbą galite pakeisti sąsajos kalbos nustatyme.</p>
 <p>PDF nustatymuose galima pridėti pareigų pavadinimą, parašą, logotipą, antraštę ir poraštę. Nurodykite, ką įtraukti į dokumentą ir kurioje vietoje rodyti logotipą. Patikrinkite rezultatą peržiūroje. Ranka nupieštas parašas yra atvaizdas, o ne skaitmeninis parašas.</p>
 <p>Dokumento kalbą pasirinkite eksportavimo dialogo lange. Pasikeis dokumento laukų pavadinimai, bet jūsų pastabos nebus išverstos ir jau išsaugotas PDF nepasikeis.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Naudokitės kalendoriumi ir priminimais</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Naudokitės kalendoriumi ir priminimais</h2>
 <p>Pradinio ekrano kalendoriuje rodomas vienas mėnuo. Virš jo matomi tik šiandienos įvykiai. Mėnesį keiskite rodyklėmis, o datą palieskite, jei norite peržiūrėti ar pridėti įvykį. Kalendoriuje gali būti rodomi ir kai kurių projekto įrašų terminai. Norėdami nustatyti priminimą, atverkite atitinkamą įrašą.</p>
 <p>Įveskite įvykio pavadinimą, datą ir laiką, įjunkite Priminimas ir nurodykite, prieš kiek minučių jį gauti. Įveskite 0, jei norite gauti priminimą įvykio pradžioje. Išsaugokite ir, kai bus paprašyta, leiskite „Android“ pranešimus. Jei jie užblokuoti, atverkite kalendoriaus pranešimų nustatymus arba „Android“ meniu Nustatymai → Programos → „Tarkastus Site“ → Pranešimai.</p>
 <p class="warning">Jei jūsų programėlės versija palaiko tikslius priminimus, suteikite leidimą „Android“ skiltyje Žadintuvai ir priminimai. Be šio leidimo „Android“ gali pranešti vėliau. Prieš pasikliaudami priminimais statybvietėje, suplanuokite įvykį po kelių minučių ir patikrinkite, ar pranešimas gaunamas užrakintame ekrane.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Pildykite statybos darbų žurnalą</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Pildykite statybos darbų žurnalą</h2>
 <ol>
 <li>Atverkite skiltį Dienoraštis, pasirinkite projektą ir sukurkite įrašą reikiamai dienai. Prireikus nurodykite, kas buvo statybvietėje, atliktus darbus, pristatymus, pertraukas ir saugos pastebėjimus.</li>
 <li>Pridėkite nuotraukų iš fotoaparato arba galerijos. Prieš bendrindami peržiūrėkite kiekvieną nuotrauką ir jos žymas. Žymos saugomos atskirai nuo originalios nuotraukos.</li>
 <li>Atverkite su projektu ir data susietus įrašus. Eksportuodami žurnalą pasirinkite, kuriuos susietus duomenis įtraukti ir, jei ši parinktis siūloma, ar rodyti vardus.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Apskaitykite darbo laiką</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Apskaitykite darbo laiką</h2>
 <p>Pirmiausia pridėkite darbuotoją ir projektą. Skiltyje Darbo laiko apskaita įveskite pamainą ranka arba paleiskite laikmatį pasirinktam darbuotojui ir projektui. Per pertraukas laikmatį pristabdykite, tada tęskite ir darbo pabaigoje sustabdykite. Patikrinkite pasiūlytą pamainą ir išsaugokite: vien sustabdžius laikmatį pamaina neišsaugoma.</p>
 <p>Patikrinkite datą, pradžios ir pabaigos laiką bei pertrauką. Jei naktinė pamaina baigiasi kitą dieną, pasirinkite tai nurodančią parinktį. Eksportuojamą laikotarpį parinkite naudodami darbuotojo, projekto ir datos filtrus. Modulis leidžia eksportuoti PDF ir XLSX formatais.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Planuokite užduotis ir tikrinkite darbus</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Planuokite užduotis ir tikrinkite darbus</h2>
 <p>Kurdami užduotis nurodykite projektą, datas ir būseną. Kai reikia, paskirkite atsakingą asmenį. Ganto diagramoje matysite datų ir priklausomybių ryšius. Kalendoriuje nurodytas terminas neatstoja darbų plano patikros.</p>
 <p>Pasikartojančioms patikroms sukurkite kontrolinio sąrašo šabloną, kiekvienoje eilutėje įrašydami po vieną punktą. Pagal šabloną sukurkite sąrašą reikiamam projektui ir pažymėkite atliktus punktus.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Tvarkykite sąmatas, pakeitimus ir išlaidas</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Tvarkykite sąmatas, pakeitimus ir išlaidas</h2>
 <p>Skiltyje Sąmatos ir pasiūlymai įveskite išlaidas, kiekius, vienetus, antkainį ir PVM. Užsakovui skirtą pasiūlymą peržiūrėkite atskirai nuo vidaus sąmatos. Prieš siųsdami patikrinkite valiutą ir mokesčių skaičiavimo prielaidas.</p>
 <p>Papildomus ir pakeistus darbus registruokite atskirai ir stebėkite sprendimo būseną. Programėlė įrašo jūsų nurodytą sprendimą, bet nepasirašo užsakovo vardu.</p>
 <p>Objekto finansų skiltyje registruokite pajamas ir išlaidas. Kvito nuotrauka gali padėti užpildyti laukus, tačiau prieš išsaugodami patikrinkite kiekvieną atpažintą reikšmę ir ištaisykite klaidas. Pirkimų vertes ir faktinius finansinius įrašus tvarkykite atskirai.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Tvarkykite pirkimų ir atsargų apskaitą</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Tvarkykite pirkimų ir atsargų apskaitą</h2>
 <p>Pridėkite tiekėją, sukurkite pirkimą reikiamame projekte ir pristatymuose registruokite priimtus bei atmestus kiekius. Priimti kiekiai papildys projekto atsargas. Atsargų judėjimo įrašuose fiksuokite pradinį likutį, kitus gavimus ar sunaudojimą. Prieš registruodami patikrinkite medžiagą ir matavimo vienetą.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Sauga, priėmimas ir garantija</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Sauga, priėmimas ir garantija</h2>
 <p>Skiltyje Statybvietės sauga fiksuokite TR ar MVR pastebėjimus ir taisytinus trūkumus: nurodykite vietą, terminą ir pridėkite nuotraukų. Rodiklis skaičiuojamas pagal įvestus pastebėjimus ir nėra teisės aktų laikymosi įrodymas. Kilus tiesioginiam pavojui veikite vietoje, nelaukdami programėlės priminimo.</p>
 <p>Skiltyje Priėmimas ir perdavimas įrašykite trūkumus ir jų būseną prieš užbaigdami priėmimą. Skiltyje Garantijos dokumentai nurodykite sutartyje nustatytas garantijos datas ir registruokite patikras arba pretenzijas.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Peržiūrėkite, išsaugokite ir bendrinkite dokumentus</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Peržiūrėkite, išsaugokite ir bendrinkite dokumentus</h2>
 <ol>
 <li>Atverkite išsaugotą įrašą arba pasirinkite projektą ir datų intervalą atitinkamame modulyje. Pasirinkite PDF veiksmą ir, prieš sugeneruodami failą, nustatykite dokumento kalbą.</li>
 <li>Peržiūroje patikrinkite projektą, datas, priedus, vardus, logotipą ir parašą. Rinkitės Išsaugoti arba Bendrinti pagal tai, ar galutinį failą norite pasilikti, ar nusiųsti.</li>
 <li>Skiltyje Perdavimo dokumentacija peržiūrėkite dokumentų sąrašą ir pažymėkite tik gavėjui skirtus failus. Užsakovo paketas ir vidinis archyvas yra skirtingos paskirties.</li>
 </ol>
 <p class="warning">Perduoti skirtas PDF ar ZIP yra galutinis eksportuotas failas, o ne redaguojamų „Site“ įrašų atsarginė kopija. Prieš bendrindami patikrinkite vardus, nuotraukas ir kitą konfidencialią informaciją.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Sukurkite privačią atsarginę kopiją ir atkurkite duomenis</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Sukurkite privačią atsarginę kopiją ir atkurkite duomenis</h2>
 <p>Pasirinkite Nustatymai → Atsarginės kopijos ir atkūrimas, sukurkite kopiją, jei prašoma nustatykite slaptažodį ir išsaugokite failą ne programėlėje. Slaptažodį saugokite atskirai, saugioje vietoje. Prieš atnaujindami programėlę ar keisdami įrenginį pasidarykite kopiją. Atskirai išsaugokite ir eksportuotus PDF dokumentus, kurių reikia kaip atskirų failų.</p>
 <p>Suderinamą „Tarkastus Site“ kopiją atkurkite į tuščią „Site“ duomenų bazę pasirinkę Nustatymai → Atkurti kopiją. Pasirinkite išsaugotą failą ir, jei prašoma, įveskite slaptažodį. Archyvas nesujungiamas su turimais įrašais. Netrinkite esamų duomenų vien norėdami išbandyti atkūrimą. Baigę patikrinkite bent vieną projektą, žurnalo įrašą ir priedą.</p>
 <p class="warning">Niekada nelaikykite privačios atsarginės kopijos bendrame darbo srities aplanke. „Site“ atsarginių kopijų negalima pakeisti „Cloud“ ar „Pro“ kopijomis.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Bendrinkite per „Google“ diską</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Bendrinkite per „Google“ diską</h2>
 <p>Jei programėlės versija ir paskyra turi „Premium“ prieigą, atverkite Nustatymai → „Tarkastus Workspace“ ir pasirinkite bendrą aplanką, į kurį galite rašyti, jei jį rodo „Android“ aplankų parinkiklis. Kitas dalyvis pasirenka tą patį aplanką naudodamas savo paskyrą, turinčią prieigą. Viename įrenginyje pasirinkite Publikuoti objektą, kitame — Peržiūrėti patvirtintus paketus. Veiksmas Sinchronizuoti bendrinamus PDF apima tam „Site“ projektui paskelbtus PDF failus. Jis neperžiūri viso „Google“ disko ir nesujungia programėlių duomenų bazių.</p>
 <p>Kai kurios bandomosios versijos, prieš atverdamos aplankų parinkiklį, prašo darbo srities ID. Tiesioginį aplankų prijungimą palaikančios versijos nuskaito ID iš aplanko; gali reikėti dar kartą pasirinkti anksčiau prijungtą aplanką. Jei parinkiklis nerodo „Google“ disko aplankų, rankiniu būdu eksportuokite ar importuokite projekto paketą, jei tai palaikoma, arba atskirai bendrinkite galutinius PDF dokumentus. Tame pačiame „Google“ disko aplanke nelaikykite privačių atsarginių kopijų.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Paskyra, prieiga ir pagalba</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Paskyra, prieiga ir pagalba</h2>
 <p>Vietiniams įrašams ir eksportui prisijungti nereikia. Paskyros ir „Premium“ skiltis atskirta nuo vietinių projekto nustatymų. Jei programėlės versija tai palaiko, joje galima patikrinti prieigą ir valdyti paskyrą. Jei negalima atlikti pirkimo, toje versijoje nepavyks aktyvinti mokamos prenumeratos.</p>
 <p>Jei negaunate priminimo, patikrinkite programėlei suteiktą pranešimų leidimą ir priminimo laiką. Jei aplanko nėra, patikrinkite paskyros prieigą, ar aplankas rodomas parinkiklyje ir ar programėlė turi teisę į jį rašyti. Jei nerandate tinkamų bendrinamų dokumentų, gali būti, kad tam projektui dar niekas nepaskelbta. Kol sprendžiate „Google“ disko problemas, pasilikite vietines kopijas.</p>
+<a class="guide-back" href="#contents">↑ Turinys</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=lt">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=lt">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=lt">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=lt">Tarkastus Pro</a></div></footer>
 </body>
 </html>

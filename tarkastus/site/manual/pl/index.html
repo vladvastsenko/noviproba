@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=pl">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=pl">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Język instrukcji: </span><i class="site-flag" data-flag="pl" aria-hidden="true"></i><span>Polski</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Język instrukcji: </span><i class="site-flag" data-flag="pl" aria-hidden="true"></i><span>Polski</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Język instrukcji">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Instrukcja obsługi</h1>
 <p>Od pierwszej budowy do odbioru: zarządzaj pracami, twórz dokumenty i chroń swoje dane w Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Spis treści</a><a href="#start">Konfiguracja pierwszej budowy</a><a href="#pdf">Podgląd, zapis i udostępnianie dokumentów</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Spis treści</h2>
 <ol>
 <li><a href="#start">Konfiguracja pierwszej budowy</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Konto, dostęp i pomoc</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Konfiguracja pierwszej budowy</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Konfiguracja pierwszej budowy</h2>
 <ol>
 <li>Przy pierwszym uruchomieniu Site wybierz język aplikacji i dotknij „Kontynuuj”. Z funkcji lokalnych można korzystać jako gość, bez zakładania konta.</li>
 <li>Otwórz „Klienci” i dodaj klienta oraz dane kontaktowe. W „Projektach” utwórz projekt, wybierz klienta i wpisz adres budowy.</li>
 <li>Na ekranie głównym wybierz aktywny projekt. Przed zapisem sprawdzaj projekt wskazany przy każdym nowym wpisie, szczególnie gdy pracujesz na różnych budowach.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Dane osobowe i język</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Dane osobowe i język</h2>
 <p>Ustawienia otworzysz ikoną koła zębatego w prawym górnym rogu. W sekcji „Dane osobowe” edytuj i zapisz imię i nazwisko, telefon oraz adres e-mail. Język aplikacji zmienisz w ustawieniu języka interfejsu.</p>
 <p>W ustawieniach PDF możesz dodać stanowisko, podpis, logo, nagłówek i stopkę. Zaznacz elementy, które mają się pojawić, wybierz położenie logo i sprawdź podgląd. Odręcznie narysowany podpis jest obrazem, a nie podpisem cyfrowym.</p>
 <p>W oknie eksportu wybierz język. Zmieni to etykiety dokumentu, ale nie przetłumaczy wpisanych uwag ani nie zmodyfikuje zapisanych plików PDF.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Kalendarz i przypomnienia</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Kalendarz i przypomnienia</h2>
 <p>Kalendarz na ekranie głównym obejmuje jeden miesiąc. Nad nim wyświetlają się tylko dzisiejsze wydarzenia. Zmień miesiąc strzałkami, a następnie dotknij daty, aby wyświetlić lub dodać wydarzenie. W kalendarzu mogą się także pojawiać obsługiwane terminy projektu; otwórz odpowiednią pozycję, aby ustawić przypomnienie.</p>
 <p>Wpisz tytuł, datę i godzinę wydarzenia, włącz „Przypomnienie” i określ, ile minut wcześniej ma nadejść. Wpisz 0, aby otrzymać je na początku wydarzenia. Zapisz i zezwól na powiadomienia, gdy Android o to poprosi. Jeśli zostały zablokowane, otwórz ustawienia powiadomień kalendarza lub Ustawienia Androida → Aplikacje → Tarkastus Site → Powiadomienia.</p>
 <p class="warning">Jeśli Twoja wersja obsługuje dokładne przypomnienia, zezwól na nie w ustawieniach „Alarmy i przypomnienia” systemu Android. Bez tego powiadomienie może nadejść później. Przed użyciem na budowie przetestuj wydarzenie zaplanowane za kilka minut przy zablokowanym ekranie.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Prowadzenie dziennika budowy</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Prowadzenie dziennika budowy</h2>
 <ol>
 <li>Otwórz „Dziennik”, wybierz projekt i dodaj wpis z właściwą datą. Zależnie od potrzeb zapisz obecność na budowie, wykonane prace, dostawy, przerwy i uwagi dotyczące bezpieczeństwa.</li>
 <li>Dodaj zdjęcia z aparatu lub galerii. Przed udostępnieniem sprawdź każde zdjęcie i naniesione oznaczenia. Oznaczenia są zapisywane oddzielnie od zdjęcia źródłowego.</li>
 <li>Otwórz wpisy powiązane z projektem i datą. Podczas eksportu dziennika wybierz dane powiązane do uwzględnienia i, jeśli jest taka opcja, zdecyduj, czy pokazać nazwiska.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Ewidencja czasu pracy</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Ewidencja czasu pracy</h2>
 <p>Najpierw dodaj pracownika i projekt. W ewidencji czasu pracy wpisz zmianę ręcznie lub uruchom licznik dla wybranego pracownika i projektu. Wstrzymaj go na czas przerwy, wznów pracę, a na końcu zatrzymaj. Sprawdź proponowaną zmianę i zapisz ją: samo zatrzymanie licznika nie zapisuje zmiany.</p>
 <p>Sprawdź datę, początek, koniec i przerwę. W przypadku zmiany nocnej wybierz opcję zakończenia następnego dnia. Filtruj według pracownika, projektu i daty, aby przygotować okres do eksportu. Moduł obsługuje PDF i XLSX.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Planowanie zadań i kontrola prac</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Planowanie zadań i kontrola prac</h2>
 <p>Twórz zadania przypisane do projektu, z datami i statusem. W razie potrzeby wskaż osobę odpowiedzialną. Na wykresie Gantta sprawdź terminy i zależności. Termin w kalendarzu nie zastępuje kontroli harmonogramu prac.</p>
 <p>Dla powtarzalnych kontroli utwórz szablon listy kontrolnej (jedna pozycja w wierszu), a następnie użyj go do utworzenia listy dla właściwego projektu. Oznaczaj pozycje w miarę ich wykonywania.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Kosztorysy, zmiany i koszty</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Kosztorysy, zmiany i koszty</h2>
 <p>W „Kosztorysach i ofertach” wprowadź koszty, ilości, jednostki, narzut i VAT. Wyświetl podgląd oferty dla klienta oddzielnie od wewnętrznego kosztorysu. Przed wysłaniem sprawdź walutę i założenia podatkowe.</p>
 <p>Rejestruj oddzielnie roboty dodatkowe lub zamienne i śledź status decyzji. Aplikacja zapisuje wprowadzoną decyzję; nie podpisuje jej w imieniu klienta.</p>
 <p>W finansach budowy ewidencjonuj przychody i wydatki. Zdjęcie paragonu może pomóc w wypełnieniu pól, ale przed zapisaniem sprawdź i popraw wszystkie rozpoznane wartości. Oddzielaj wartość zakupów od rzeczywistych zapisów finansowych.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Zakupy i zapasy</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Zakupy i zapasy</h2>
 <p>Dodaj dostawcę, utwórz zakup dla właściwego projektu i zarejestruj dostawy, wskazując ilości przyjęte i odrzucone. Przyjęte ilości zasilają zapas projektu. W ruchach magazynowych wpisuj stan początkowy, inne przyjęcia lub zużycie. Przed zapisem sprawdź materiał i jednostkę.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Bezpieczeństwo, odbiór i gwarancja</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Bezpieczeństwo, odbiór i gwarancja</h2>
 <p>W module bezpieczeństwa budowy zapisuj obserwacje TR lub MVR i nieprawidłowości wymagające działań naprawczych wraz z lokalizacją, terminem i zdjęciami. Wynik opiera się na wpisanych obserwacjach i nie stanowi dowodu zgodności z przepisami. Nie czekaj na przypomnienie z aplikacji w razie bezpośredniego zagrożenia na budowie.</p>
 <p>W sekcji „Odbiór i przekazanie” zarejestruj usterki oraz ich status przed zakończeniem odbioru. Wpisz daty gwarancji zgodnie z umową i śledź przeglądy lub zgłoszenia w dokumentach gwarancyjnych.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Podgląd, zapis i udostępnianie dokumentów</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Podgląd, zapis i udostępnianie dokumentów</h2>
 <ol>
 <li>Otwórz zapisany wpis lub wybierz projekt i zakres dat w odpowiednim module. Wybierz operację PDF, a przed wygenerowaniem dokumentu wybierz jego język.</li>
 <li>Sprawdź podgląd: projekt, daty, załączniki, nazwiska, logo i podpis. Świadomie wybierz „Zapisz” lub „Udostępnij”, aby zachować lub wysłać gotowy plik.</li>
 <li>Przy dokumentacji odbiorowej sprawdź wykaz dokumentów i zaznacz tylko pliki przeznaczone dla odbiorcy. Pakiet dla klienta i archiwum wewnętrzne służą różnym celom.</li>
 </ol>
 <p class="warning">PDF lub ZIP przekazania to gotowy eksport, a nie kopia zapasowa edytowalnych danych Site. Przed udostępnieniem sprawdź dane osobowe, zdjęcia i inne poufne materiały.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Prywatna kopia zapasowa i przywracanie</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Prywatna kopia zapasowa i przywracanie</h2>
 <p>W Ustawieniach → Kopia zapasowa i przywracanie utwórz kopię, ustaw hasło, jeśli aplikacja o nie poprosi, i zapisz plik poza aplikacją. Hasło trzymaj oddzielnie w bezpiecznym miejscu. Zrób kopię przed aktualizacją lub zmianą urządzenia. Potrzebne niezależnie pliki PDF zachowaj oddzielnie.</p>
 <p>Zgodną kopię Tarkastus Site przywróć do pustej bazy Site przez Ustawienia → Przywróć kopię zapasową. Wybierz plik i podaj hasło, jeśli aplikacja o nie poprosi. Przywracanie nie scala archiwum z istniejącymi wpisami. Nie usuwaj istniejących danych tylko po to, aby je przetestować. Po przywróceniu sprawdź co najmniej jeden projekt, wpis dziennika i załącznik.</p>
 <p class="warning">Nigdy nie zapisuj prywatnej kopii zapasowej w udostępnionym folderze obszaru roboczego. Kopie Site nie są wymienne z kopiami Cloud ani Pro.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Udostępnianie przez Dysk Google</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Udostępnianie przez Dysk Google</h2>
 <p>Jeśli wersja i konto mają dostęp Premium, w Ustawieniach → Tarkastus Workspace wybierz udostępniony folder z prawem zapisu, o ile pokazuje go selektor Androida. Druga osoba wybiera ten sam folder, używając własnego konta z dostępem. Na jednym urządzeniu opublikuj projekt, a na drugim przeglądaj zatwierdzone pakiety. Synchronizacja udostępnionych PDF działa dla plików opublikowanych dla danego projektu Site; nie przeszukuje całego Dysku ani nie scala baz aplikacji.</p>
 <p>Niektóre wersje testowe wymagają podania identyfikatora obszaru roboczego przed otwarciem selektora. W wersjach obsługujących bezpośrednie łączenie identyfikator jest odczytywany z folderu; przy starszym połączeniu może być konieczny ponowny wybór folderu. Jeśli selektor nie pokazuje folderów Dysku Google, użyj ręcznego eksportu lub importu pakietu projektu, gdzie jest dostępny, albo udostępnij osobno gotowe PDF. Nie korzystaj z tego samego folderu dla prywatnych kopii.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Konto, dostęp i pomoc</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Konto, dostęp i pomoc</h2>
 <p>Lokalne wpisy i eksport nie wymagają logowania. Sekcja konta i Premium jest oddzielona od ustawień lokalnego projektu. Umożliwia sprawdzenie uprawnień lub zarządzanie kontem, o ile wersja to obsługuje. Gdy zakupy nie są dostępne, z tej wersji nie włączysz płatnej subskrypcji.</p>
 <p>Jeśli brak przypomnienia, sprawdź uprawnienia do powiadomień oraz godzinę i wyprzedzenie przypomnienia. Jeśli brakuje folderu, sprawdź dostęp konta, widoczność w selektorze i uprawnienie do zapisu. Brak dokumentów może oznaczać, że dla projektu nic jeszcze nie opublikowano. Podczas rozwiązywania problemów z Dyskiem zachowaj kopie lokalne.</p>
+<a class="guide-back" href="#contents">↑ Spis treści</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=pl">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=pl">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=pl">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=pl">Tarkastus Pro</a></div></footer>
 </body>
 </html>

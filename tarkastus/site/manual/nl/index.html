@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=en">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=nl">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Taal van de handleiding: </span><i class="site-flag" data-flag="nl" aria-hidden="true"></i><span>Nederlands</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Taal van de handleiding: </span><i class="site-flag" data-flag="nl" aria-hidden="true"></i><span>Nederlands</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Taal van de handleiding">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Gebruikershandleiding</h1>
 <p>Van het eerste bouwproject tot de oplevering: zo organiseert u de bouwplaats, stelt u documenten op en beveiligt u uw gegevens in Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Inhoud</a><a href="#start">Uw eerste bouwplaats instellen</a><a href="#pdf">Documenten bekijken, opslaan en delen</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Inhoud</h2>
 <ol>
 <li><a href="#start">Uw eerste bouwplaats instellen</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Account, toegang en hulp</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Uw eerste bouwplaats instellen</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Uw eerste bouwplaats instellen</h2>
 <ol>
 <li>Kies bij de eerste start van Site de app-taal en tik op ‘Doorgaan’. U kunt lokale functies als gast gebruiken, zonder een account aan te maken.</li>
 <li>Open ‘Klanten’ en voeg de klant en de contactgegevens toe. Open ‘Projecten’, maak een project aan, selecteer de klant en vul het adres van de bouwplaats in.</li>
 <li>Kies op het startscherm het actieve project. Controleer bij elk nieuw item welk project wordt weergegeven voordat u het opslaat, vooral als u wisselt tussen bouwplaatsen.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Persoonlijke gegevens en taal</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Persoonlijke gegevens en taal</h2>
 <p>Open de instellingen met het tandwiel rechtsboven. Open ‘Persoonlijke gegevens’, wijzig uw naam, telefoonnummer en e-mailadres en sla de wijzigingen op. Kies bij de instelling voor de interfacetaal een andere app-taal.</p>
 <p>In de pdf-instellingen kunt u een functie, handtekening, logo, koptekst en voettekst toevoegen. Kies wat u wilt opnemen en waar het logo moet staan. Controleer vervolgens het voorbeeld. Een getekende handtekening is een afbeelding, geen digitale handtekening.</p>
 <p>Kies de taal in het exportvenster. Dit verandert de labels in het document, maar vertaalt uw eigen notities niet en past eerder opgeslagen pdf’s niet aan.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. De kalender en herinneringen gebruiken</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">De kalender en herinneringen gebruiken</h2>
 <p>De kalender op het startscherm toont één maand. Erboven staan alleen de afspraken van vandaag. Wissel van maand met de pijlen en tik op een datum om een afspraak te bekijken of toe te voegen. Sommige projectdeadlines kunnen ook op de kalender staan. Open het betreffende item om een herinnering in te stellen.</p>
 <p>Vul de titel, datum en tijd in, schakel ‘Herinnering’ in en stel het aantal minuten vooraf in. Vul 0 in voor een herinnering op het begintijdstip. Sla de afspraak op en geef Android toestemming voor meldingen als daarom wordt gevraagd. Zijn ze geblokkeerd? Ga naar de meldingsinstellingen van de kalender of naar ‘Android-instellingen → Apps → Tarkastus Site → Meldingen’.</p>
 <p class="warning">Als uw versie exacte herinneringen ondersteunt, sta die dan in Android toe onder ‘Alarmen en herinneringen’. Zonder deze toestemming kan Android de melding later bezorgen. Test voor gebruik op de bouwplaats een afspraak die een paar minuten later begint, met het scherm vergrendeld.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Een bouwdagboek bijhouden</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Een bouwdagboek bijhouden</h2>
 <ol>
 <li>Open het dagboek, selecteer het project en maak een item voor de juiste datum. Noteer zo nodig wie aanwezig was, welk werk is uitgevoerd, welke leveringen er waren, welke onderbrekingen optraden en wat u op veiligheidsgebied hebt waargenomen.</li>
 <li>Voeg foto’s toe via de camera of de galerij. Controleer elke foto en de aantekeningen voordat u deelt. Markeringen worden los van de oorspronkelijke afbeelding opgeslagen.</li>
 <li>Open gerelateerde items voor het project en de datum. Bij het exporteren van het dagboek kunt u kiezen welke gerelateerde gegevens worden opgenomen en, als de optie beschikbaar is, of namen zichtbaar zijn.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Werktijd registreren</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Werktijd registreren</h2>
 <p>Voeg eerst een medewerker en een project toe. Voer bij werktijdregistratie handmatig een dienst in of start de timer voor de gekozen medewerker en het gekozen project. Pauzeer tijdens een onderbreking, hervat daarna en stop aan het eind. Controleer de voorgestelde dienst en sla die op. Alleen de timer stoppen slaat nog geen dienst op.</p>
 <p>Controleer datum, begin- en eindtijd en pauze. Selecteer bij een nachtdienst de optie die aangeeft dat de dienst de volgende dag eindigt. Stel de gewenste exportperiode in met de filters voor medewerker, project en datum. De module ondersteunt pdf en xlsx.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Taken plannen en werk controleren</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Taken plannen en werk controleren</h2>
 <p>Maak taken aan met een project, datums en status. Wijs waar nodig een verantwoordelijke aan. In de ganttweergave ziet u hoe termijnen en afhankelijkheden samenhangen. Een deadline op de kalender vervangt een controle van de werkplanning niet.</p>
 <p>Maak voor terugkerende controles een checklisttemplate met één item per regel. Maak daarmee een checklist voor het juiste project en vink items af zodra ze klaar zijn.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Ramingen, wijzigingen en kosten beheren</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Ramingen, wijzigingen en kosten beheren</h2>
 <p>Voer in ‘Ramingen en offertes’ kosten, hoeveelheden, eenheden, opslag en btw in. Bekijk de offerte voor de klant apart van de interne raming. Controleer de valuta en de fiscale uitgangspunten voordat u de offerte verstuurt.</p>
 <p>Registreer meerwerk of gewijzigd werk apart en volg de besluitstatus. De app legt het door u ingevoerde besluit vast, maar ondertekent het niet namens de klant.</p>
 <p>Gebruik de bouwplaatsfinanciën voor vastgelegde inkomsten en uitgaven. Een foto van het betaalbewijs kan helpen velden in te vullen. Controleer elke herkende waarde en corrigeer deze vóór het opslaan. Houd inkoopbedragen en daadwerkelijke financiële boekingen gescheiden.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Inkopen en voorraden beheren</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Inkopen en voorraden beheren</h2>
 <p>Voeg een leverancier toe, leg de aankoop vast voor het juiste project en registreer leveringen met de geaccepteerde en geweigerde hoeveelheden. Geaccepteerde hoeveelheden worden aan de projectvoorraad toegevoegd. Gebruik voorraadmutaties voor de beginvoorraad, andere ontvangsten en verbruik. Controleer materiaal en eenheid voordat u een mutatie vastlegt.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Veiligheid, oplevering en garantie</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Veiligheid, oplevering en garantie</h2>
 <p>Registreer bij bouwplaatsveiligheid TR- of MVR-waarnemingen en punten die moeten worden verholpen, met locatie, termijn en ondersteunende foto’s. De score is gebaseerd op vastgelegde waarnemingen en bewijst niet dat aan de wet is voldaan. Pak onmiddellijk gevaar direct op de bouwplaats aan en wacht niet op een herinnering van de app.</p>
 <p>Gebruik acceptatie en oplevering om vóór de afsluiting gebreken en hun status vast te leggen. Neem de garantiedata over uit de overeenkomst en volg inspecties of claims bij de garantiedocumenten.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Documenten bekijken, opslaan en delen</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Documenten bekijken, opslaan en delen</h2>
 <ol>
 <li>Open een opgeslagen item of selecteer het project en de periode in de passende module. Kies de pdf-actie en daarna de documenttaal voordat u het document genereert.</li>
 <li>Controleer in het voorbeeld het project, datums, bijlagen, namen, logo en handtekening. Kies ‘Opslaan’ om het definitieve bestand te bewaren of ‘Delen’ om het te versturen.</li>
 <li>Controleer voor de opleverdocumentatie de documentenlijst en selecteer alleen de bestanden voor de ontvanger. Het klantpakket en het interne archief hebben verschillende doelen.</li>
 </ol>
 <p class="warning">Een pdf of opleverzip bevat een definitieve export, geen back-up van bewerkbare gegevens in Site. Controleer namen, foto’s en andere vertrouwelijke gegevens vóór het delen.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Een privéback-up maken en terugzetten</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Een privéback-up maken en terugzetten</h2>
 <p>Maak onder ‘Instellingen → Back-up en herstel’ een back-up, stel zo nodig een wachtwoord in en sla het bestand buiten de app op. Bewaar het wachtwoord apart op een veilige plaats. Maak een kopie voordat u bijwerkt of overstapt op een ander apparaat. Sla geëxporteerde pdf’s die u onafhankelijk nodig hebt ook apart op.</p>
 <p>Zet een compatibele Tarkastus Site-back-up terug in een lege Site-database via ‘Instellingen → Back-up terugzetten’. Kies het opgeslagen bestand en voer het wachtwoord in als daarom wordt gevraagd. Deze handeling voegt het archief niet samen met bestaande gegevens. Wis geen bestaande gegevens alleen om het herstel te testen. Controleer na herstel minstens één project, één dagboekitem en één bijlage.</p>
 <p class="warning">Gebruik nooit een gedeelde werkruimtemap voor een privéback-up. Een back-up van Site is niet uitwisselbaar met back-ups van Cloud of Pro.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Delen via Google Drive</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Delen via Google Drive</h2>
 <p>Als de app-versie en het account Premium-toegang bieden, opent u ‘Instellingen → Tarkastus-werkruimte’ en kiest u een schrijfbare gedeelde map, als Android die in de bestandskiezer toont. De andere deelnemer kiest dezelfde map met een eigen account dat toegang heeft. Publiceer het project op het ene apparaat en bekijk de gepubliceerde pakketten op het andere. Bij het synchroniseren van gedeelde pdf’s verwerkt Site alleen de pdf’s die voor dat project zijn gepubliceerd. Het doorzoekt niet alle pdf’s op Drive en voegt geen app-databases samen.</p>
 <p>Sommige testversies vragen vóór het openen van de kiezer om de werkruimte-ID. Een versie die rechtstreeks mappen kan verbinden, leest de bestaande ID uit de map. Mogelijk moet u een eerder verbonden map opnieuw selecteren. Biedt de kiezer geen Google Drive-mappen aan? Exporteer of importeer projectpakketten handmatig als die optie beschikbaar is, of deel de definitieve pdf’s apart. Gebruik dezelfde Drive-map niet voor privéback-ups.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Account, toegang en hulp</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Account, toegang en hulp</h2>
 <p>Voor lokale gegevens en exports hoeft u niet in te loggen. ‘Account en Premium’ staat los van de lokale projectinstellingen. Hier kunt u de toegang controleren of uw account beheren, als uw versie dit ondersteunt. Is afrekenen niet beschikbaar, dan kunt u vanuit die versie geen betaald abonnement activeren.</p>
 <p>Krijgt u geen herinnering? Controleer of de app meldingen mag versturen en of het herinneringstijdstip klopt. Ontbreekt een map, controleer dan of het account toegang heeft, of de kiezer de map toont en of de app erin mag schrijven. Als er geen bijpassende gedeelde documenten zijn, is er mogelijk nog niets voor dat project gepubliceerd. Bewaar de lokale kopieën zolang u Drive-problemen oplost.</p>
+<a class="guide-back" href="#contents">↑ Inhoud</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=en">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=nl">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=en">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=en">Tarkastus Pro</a></div></footer>
 </body>
 </html>

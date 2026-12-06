@@ -34,15 +34,15 @@
 <link rel="alternate" hreflang="is" href="https://vladi.fi/tarkastus/site/manual/is/">
 <link rel="alternate" hreflang="x-default" href="https://vladi.fi/tarkastus/site/manual/en/">
 <link rel="stylesheet" href="/assets/site-flags.css?v=2">
-<link rel="stylesheet" href="../manual.css?v=3">
-<script src="../language-picker.js" defer></script>
+<link rel="stylesheet" href="/assets/tarkastus-guide-layout.css?v=1">
+<script src="../language-picker.js?v=2" defer></script>
 </head>
-<body>
-<header>
-<div class="bar">
-<a class="brand" href="/tarkastus/?lang=pt">Tarkastus Suite</a>
+<body class="guide-page guide-page--site">
+<header class="guide-header">
+<div class="guide-wrap guide-bar">
+<a class="guide-brand" href="/tarkastus/?lang=pt">Tarkastus Site</a>
 <details class="guide-language-picker">
-<summary><span class="sr-only">Idioma do manual: </span><i class="site-flag" data-flag="pt" aria-hidden="true"></i><span>Português</span><span class="guide-chevron" aria-hidden="true"></span></summary>
+<summary><span class="guide-sr">Idioma do manual: </span><i class="site-flag" data-flag="pt" aria-hidden="true"></i><span>Português</span><span class="guide-chevron" aria-hidden="true"></span></summary>
 <nav class="guide-language-list" aria-label="Idioma do manual">
 <a href="/tarkastus/site/manual/en/" data-guide-language="en" lang="en" hreflang="en"><i class="site-flag" data-flag="gb" aria-hidden="true"></i><span>English</span></a>
 <a href="/tarkastus/site/manual/fi/" data-guide-language="fi" lang="fi" hreflang="fi"><i class="site-flag" data-flag="fi" aria-hidden="true"></i><span>Suomi</span></a>
@@ -75,12 +75,13 @@
 </div>
 </header>
 <main>
-<div class="hero">
-<p class="eyebrow">Tarkastus Site · Android</p>
+<section class="guide-hero"><div class="guide-wrap">
+<p class="guide-eyebrow">Tarkastus Site</p>
 <h1>Guia de utilização</h1>
 <p>Da primeira obra à entrega: como gerir a obra, preparar documentos e proteger os seus registos no Tarkastus Site.</p>
-</div>
-<nav class="toc" aria-labelledby="toc-heading">
+<div class="guide-actions"><a href="#contents">Índice</a><a href="#start">Configurar a primeira obra</a><a href="#pdf">Pré-visualizar, guardar e partilhar documentos</a></div></div></section>
+<div class="guide-wrap guide-layout">
+<nav class="guide-toc" id="contents" aria-labelledby="toc-heading">
 <h2 id="toc-heading">Índice</h2>
 <ol>
 <li><a href="#start">Configurar a primeira obra</a></li>
@@ -98,87 +99,114 @@
 <li><a href="#account">Conta, acesso e ajuda</a></li>
 </ol>
 </nav>
-<div class="grid">
-<section class="card" id="start" aria-labelledby="start-heading">
-<h2 id="start-heading">1. Configurar a primeira obra</h2>
+<div class="guide-chapters">
+<section class="guide-chapter" id="start" aria-labelledby="start-heading">
+<span class="guide-num" aria-hidden="true">01</span>
+<h2 id="start-heading">Configurar a primeira obra</h2>
 <ol>
 <li>Na primeira abertura do Site, escolha o idioma da aplicação e toque em «Continuar». Pode usar as funções locais como convidado, sem criar uma conta.</li>
 <li>Abra «Clientes» e adicione o cliente e os respetivos contactos. Abra «Projetos», crie um projeto, selecione o cliente e preencha a morada da obra.</li>
 <li>Selecione o projeto ativo no ecrã inicial. Antes de guardar cada novo registo, verifique o projeto apresentado, especialmente ao alternar entre obras.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="profile" aria-labelledby="profile-heading">
-<h2 id="profile-heading">2. Dados pessoais e idioma</h2>
+<section class="guide-chapter" id="profile" aria-labelledby="profile-heading">
+<span class="guide-num" aria-hidden="true">02</span>
+<h2 id="profile-heading">Dados pessoais e idioma</h2>
 <p>Abra as definições através da roda dentada no canto superior direito. Em «Dados pessoais», altere o nome, o telefone e o endereço de correio eletrónico e guarde. Para mudar o idioma da aplicação, utilize a definição do idioma da interface.</p>
 <p>Nas definições de PDF pode acrescentar cargo, assinatura, logótipo, cabeçalho e rodapé. Selecione os elementos a incluir, escolha a posição do logótipo e consulte a pré-visualização. Uma assinatura desenhada é uma imagem, não uma assinatura digital.</p>
 <p>Escolha o idioma na janela de exportação. Os rótulos do documento mudam, mas as notas que escreveu não são traduzidas e os PDF já guardados não são alterados.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="calendar" aria-labelledby="calendar-heading">
-<h2 id="calendar-heading">3. Utilizar o calendário e os lembretes</h2>
+<section class="guide-chapter" id="calendar" aria-labelledby="calendar-heading">
+<span class="guide-num" aria-hidden="true">03</span>
+<h2 id="calendar-heading">Utilizar o calendário e os lembretes</h2>
 <p>O calendário do ecrã inicial mostra um mês. Acima dele aparecem apenas os eventos do dia. Use as setas para mudar de mês e toque numa data para consultar ou adicionar um evento. Alguns prazos de projeto também aparecem no calendário; abra o elemento respetivo para configurar o lembrete.</p>
 <p>Introduza o título, a data e a hora do evento, ative «Lembrete» e indique a antecedência em minutos. Introduza 0 para receber o lembrete no início do evento. Guarde e autorize as notificações Android quando solicitado. Se as tiver bloqueado, abra as definições de notificações do calendário ou «Definições do Android → Aplicações → Tarkastus Site → Notificações».</p>
 <p class="warning">Se a sua versão oferecer lembretes à hora exata, autorize-os em «Alarmes e lembretes» nas definições do Android. Sem esta opção, o Android pode notificar mais tarde. Antes de depender dos lembretes em obra, teste um evento daí a alguns minutos com o ecrã bloqueado.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="diary" aria-labelledby="diary-heading">
-<h2 id="diary-heading">4. Manter um diário de obra</h2>
+<section class="guide-chapter" id="diary" aria-labelledby="diary-heading">
+<span class="guide-num" aria-hidden="true">04</span>
+<h2 id="diary-heading">Manter um diário de obra</h2>
 <ol>
 <li>Abra o diário, escolha o projeto e crie uma entrada no dia correto. Registe, conforme necessário, as presenças em obra, os trabalhos executados, as entregas, as interrupções e as observações de segurança.</li>
 <li>Adicione fotografias da câmara ou da galeria. Antes de partilhar, reveja cada fotografia e as respetivas anotações. As marcações são guardadas separadamente da imagem original.</li>
 <li>Abra os registos associados ao projeto e à data. Ao exportar o diário, pode escolher os dados relacionados a incluir e, quando essa opção estiver disponível, se pretende mostrar os nomes.</li>
 </ol>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="time" aria-labelledby="time-heading">
-<h2 id="time-heading">5. Registar o tempo de trabalho</h2>
+<section class="guide-chapter" id="time" aria-labelledby="time-heading">
+<span class="guide-num" aria-hidden="true">05</span>
+<h2 id="time-heading">Registar o tempo de trabalho</h2>
 <p>Adicione primeiro um trabalhador e um projeto. No registo de horas, introduza manualmente um turno ou inicie o cronómetro para o trabalhador e o projeto selecionados. Coloque em pausa durante os intervalos, retome e pare no fim. Reveja e guarde o turno proposto: parar o cronómetro não guarda o turno por si só.</p>
 <p>Confira a data, o início, o fim e o intervalo. Num turno noturno, selecione a opção que indica que termina no dia seguinte. Use os filtros por trabalhador, projeto e data para preparar o período a exportar. O módulo exporta em PDF e XLSX.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="plan" aria-labelledby="plan-heading">
-<h2 id="plan-heading">6. Planear tarefas e verificar trabalhos</h2>
+<section class="guide-chapter" id="plan" aria-labelledby="plan-heading">
+<span class="guide-num" aria-hidden="true">06</span>
+<h2 id="plan-heading">Planear tarefas e verificar trabalhos</h2>
 <p>Crie tarefas com um projeto, datas e estado. Atribua um responsável quando aplicável. Use o diagrama de Gantt para entender a relação entre as datas e as dependências. Um prazo no calendário não substitui a verificação do plano de trabalho.</p>
 <p>Para verificações periódicas, crie um modelo de lista de verificação com um elemento por linha. A partir do modelo, crie a lista para o projeto adequado e assinale os elementos à medida que são concluídos.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="cost" aria-labelledby="cost-heading">
-<h2 id="cost-heading">7. Gerir orçamentos, alterações e custos</h2>
+<section class="guide-chapter" id="cost" aria-labelledby="cost-heading">
+<span class="guide-num" aria-hidden="true">07</span>
+<h2 id="cost-heading">Gerir orçamentos, alterações e custos</h2>
 <p>Em «Orçamentos e propostas», introduza custos, quantidades, unidades, acréscimos e IVA. Pré-visualize a proposta ao cliente separadamente do cálculo interno. Antes do envio, confirme a moeda e os pressupostos fiscais.</p>
 <p>Registe separadamente trabalhos adicionais ou alterados e acompanhe o estado da decisão. A aplicação regista a decisão introduzida, mas não assina em nome do cliente.</p>
 <p>Nas finanças da obra, registe receitas e despesas. Uma fotografia do comprovativo pode ajudar a preencher campos; confira todos os valores reconhecidos e corrija-os antes de guardar. Mantenha os valores das compras separados dos movimentos financeiros efetivos.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="stock" aria-labelledby="stock-heading">
-<h2 id="stock-heading">8. Organizar compras e existências</h2>
+<section class="guide-chapter" id="stock" aria-labelledby="stock-heading">
+<span class="guide-num" aria-hidden="true">08</span>
+<h2 id="stock-heading">Organizar compras e existências</h2>
 <p>Adicione um fornecedor, crie a compra para o projeto correto e registe as entregas com as quantidades aceites e rejeitadas. As quantidades aceites entram nas existências do projeto. Utilize os movimentos de stock para registar o stock inicial, outras entradas ou os consumos. Confirme o material e a unidade antes de registar um movimento.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="safety" aria-labelledby="safety-heading">
-<h2 id="safety-heading">9. Segurança, receção e garantia</h2>
+<section class="guide-chapter" id="safety" aria-labelledby="safety-heading">
+<span class="guide-num" aria-hidden="true">09</span>
+<h2 id="safety-heading">Segurança, receção e garantia</h2>
 <p>Em «Segurança em obra», registe observações TR ou MVR e anomalias a corrigir, indicando local, prazo e fotografias comprovativas. O índice é calculado a partir das observações registadas e não comprova conformidade legal. Perante um perigo imediato, intervenha na obra sem esperar por um aviso da aplicação.</p>
 <p>Em «Receção e entrega», registe os defeitos e o respetivo estado antes de concluir a receção. Registe as datas de garantia a partir do contrato e acompanhe inspeções ou reclamações nos documentos de garantia.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="pdf" aria-labelledby="pdf-heading">
-<h2 id="pdf-heading">10. Pré-visualizar, guardar e partilhar documentos</h2>
+<section class="guide-chapter" id="pdf" aria-labelledby="pdf-heading">
+<span class="guide-num" aria-hidden="true">10</span>
+<h2 id="pdf-heading">Pré-visualizar, guardar e partilhar documentos</h2>
 <ol>
 <li>Abra um registo guardado ou escolha o projeto e o intervalo de datas no módulo adequado. Selecione a opção de PDF, e depois o idioma do documento, antes de o gerar.</li>
 <li>Na pré-visualização, confira projeto, datas, anexos, nomes, logótipo e assinatura. Escolha «Guardar» para conservar o ficheiro final ou «Partilhar» para o enviar.</li>
 <li>Na documentação de entrega, reveja o índice e selecione apenas os ficheiros destinados ao destinatário. O dossiê do cliente e o arquivo interno têm fins diferentes.</li>
 </ol>
 <p class="warning">Um PDF ou ZIP de entrega é uma exportação final, não uma cópia de segurança dos registos editáveis do Site. Reveja nomes, fotografias e outras informações confidenciais antes de partilhar.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="backup" aria-labelledby="backup-heading">
-<h2 id="backup-heading">11. Criar e restaurar uma cópia de segurança privada</h2>
+<section class="guide-chapter" id="backup" aria-labelledby="backup-heading">
+<span class="guide-num" aria-hidden="true">11</span>
+<h2 id="backup-heading">Criar e restaurar uma cópia de segurança privada</h2>
 <p>Em «Definições → Cópia de segurança e restauro», crie uma cópia, defina uma palavra-passe se solicitado e guarde o ficheiro fora da aplicação. Conserve a palavra-passe em separado, num local seguro. Guarde uma cópia antes de atualizar a aplicação ou mudar de equipamento. Guarde também, em separado, os PDF exportados a que precise de aceder independentemente.</p>
 <p>Restaure uma cópia compatível do Tarkastus Site para uma base de dados Site vazia em «Definições → Restaurar cópia de segurança». Escolha o ficheiro guardado e introduza a palavra-passe se for pedida. O conteúdo da cópia não é combinado com os registos existentes. Não apague dados existentes só para testar o restauro. No fim, verifique pelo menos um projeto, uma entrada no diário e um anexo.</p>
 <p class="warning">Nunca use uma pasta partilhada da área de trabalho para uma cópia privada. As cópias de segurança do Site não são compatíveis com as do Cloud ou do Pro.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="drive" aria-labelledby="drive-heading">
-<h2 id="drive-heading">12. Partilhar através do Google Drive</h2>
+<section class="guide-chapter" id="drive" aria-labelledby="drive-heading">
+<span class="guide-num" aria-hidden="true">12</span>
+<h2 id="drive-heading">Partilhar através do Google Drive</h2>
 <p>Se a versão e a conta tiverem acesso Premium, abra «Definições → Área de trabalho Tarkastus» e escolha uma pasta partilhada com permissão de escrita, se esta aparecer no seletor do Android. O outro participante seleciona a mesma pasta partilhada com a sua própria conta autorizada. Num equipamento, publique o projeto; no outro, consulte os pacotes publicados. A sincronização de PDF partilhados só utiliza os ficheiros publicados para esse projeto do Site: não pesquisa todos os PDF no Drive nem combina bases de dados de aplicações.</p>
 <p>Algumas versões de teste pedem um identificador da área de trabalho antes de abrir o seletor. Nas versões que admitem ligar diretamente a uma pasta, o identificador existente é lido da pasta; poderá ter de voltar a selecionar uma pasta já ligada. Se o seletor não mostrar pastas do Google Drive, use a exportação e importação manual dos pacotes de projeto, quando disponível, ou partilhe em separado os PDF finais. Não use a mesma pasta do Drive para cópias privadas.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
-<section class="card" id="account" aria-labelledby="account-heading">
-<h2 id="account-heading">13. Conta, acesso e ajuda</h2>
+<section class="guide-chapter" id="account" aria-labelledby="account-heading">
+<span class="guide-num" aria-hidden="true">13</span>
+<h2 id="account-heading">Conta, acesso e ajuda</h2>
 <p>Não é preciso iniciar sessão para usar os registos e as exportações locais. A secção «Conta e Premium» está separada das definições locais do projeto. Utilize-a para consultar o acesso ou gerir a conta se a sua versão o permitir. Se a compra não estiver disponível, não poderá ativar uma subscrição paga a partir dessa versão.</p>
 <p>Se faltar um lembrete, confirme a permissão de notificações da aplicação e a hora do lembrete. Se faltar uma pasta, confirme o acesso da conta e se o seletor a mostra e a aplicação pode escrever nela. Se não aparecerem documentos partilhados correspondentes, poderá ainda não ter sido publicado nada para esse projeto. Mantenha as cópias locais enquanto resolver problemas do Drive.</p>
+<a class="guide-back" href="#contents">↑ Índice</a>
 </section>
 </div>
+</div>
 </main>
-<footer><a href="/tarkastus/?lang=pt">Tarkastus Suite</a></footer>
+<footer class="guide-footer"><div class="guide-wrap"><strong>Tarkastus Site</strong><a href="/tarkastus/?lang=pt">Tarkastus Suite</a><a href="/tarkastus/manual/?lang=en">Tarkastus Cloud</a><a href="/tarkastus/pro/manual/?lang=pt">Tarkastus Pro</a></div></footer>
 </body>
 </html>
