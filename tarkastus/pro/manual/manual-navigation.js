@@ -146,7 +146,7 @@ const labels = {
     e.preventDefault();
   });
   const clean = k => ({ no: 'nb', 'nb-no': 'nb', 'pt-pt': 'pt', 'cs-cz': 'cs' }[k] || k);
-  fetch('locales.json?v=3').then(r => {
+  fetch('locales.json?v=4').then(r => {
     if (!r.ok) throw Error(r.status);
     return r.json();
   }).then(data => {
