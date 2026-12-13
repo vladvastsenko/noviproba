@@ -1,0 +1,19 @@
+/* The original Tarkastus marks also serve as in-page app navigation. */
+.hero .suite-icons{gap:clamp(8px,2vw,24px);margin:0 auto;width:100%;max-width:620px}
+.suite-icons>a{min-width:0;display:grid;justify-items:center;gap:12px;padding:12px 4px;color:#fff;text-decoration:none}
+.suite-icons>a:first-child{color:#9edaff}.suite-icons>a:nth-child(2){color:#ffd47c}.suite-icons>a:nth-child(3){color:#9be7ad}
+.hero .suite-icons img{display:block;width:100%;height:auto;max-width:184px;border-radius:0}
+.suite-icons>a:hover strong{text-decoration:underline;text-underline-offset:.25em}
+.suite-icons>a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:12px}
+#team .app{scroll-margin-top:8.5rem}
+#team .app .welcome{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#eef5fd}
+#team .app.pro .welcome{background:#fff3e7}#team .app.site .welcome{background:#edf8ec}
+:lang(ru) #team .app .welcome{aspect-ratio:1672/941;object-fit:cover}
+.brand-promo-note{margin:-.2rem 0 1.3rem}.brand-suite-mark{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.brand-suite-mark img{display:block;width:100%;height:auto;aspect-ratio:1}
+.cloud-brand-hero{display:grid;grid-template-columns:1fr minmax(0,.95fr);align-items:center;gap:clamp(22px,5vw,70px)}
+.cloud-brand-hero figure{margin:0}.cloud-brand-hero figure img{width:100%;height:auto;display:block;border-radius:14px}
+.cloud-brand-hero figcaption{font-size:.85rem;color:#555753;margin-top:.7rem}
+.cloud-brand-icon{width:56px;height:56px;vertical-align:middle;margin-right:.5rem}
+@media(max-width:850px){.hero .suite-icons{max-width:460px;margin-inline:0}.cloud-brand-hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hero .hero-promo{transform:none!important}}
