@@ -136,3 +136,19 @@ footer{background:#fff;border-top:1px solid var(--line)}
     box-shadow:0 -16px 30px -32px #11283a80;
   }
 }
+
+/* Brand accounts — compact, accessible external links in the opening panel. */
+.social-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.social-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:5px 10px 5px 5px;border:1px solid #ffffff30;border-radius:12px;background:#ffffff0b;color:#f4f8fc;font-size:12px;font-weight:650;transition:background .18s,border-color .18s}
+.social-symbol{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:8px;color:#fff}
+.social-tiktok .social-symbol{background:#121216}
+.social-instagram .social-symbol{background:linear-gradient(135deg,#7252d1,#cc367f 55%,#ef9340)}
+.social-youtube .social-symbol{background:#ed2024}
+.social-facebook .social-symbol{background:#1877f2}
+.social-link:hover{background:#ffffff22;border-color:#ffffff75}
+.social-link:focus-visible{outline-color:#a1e4ff}
+@media(min-width:761px) and (max-width:999px),(max-width:520px){
+  .social-link{width:44px;padding:5px}
+  .social-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%)}
+}
+@media(max-width:760px){.social-links{margin-bottom:18px}}
