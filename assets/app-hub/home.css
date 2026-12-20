@@ -81,3 +81,58 @@ footer{background:#fff;border-top:1px solid var(--line)}
 @media(max-width:520px){.nav a:first-child{display:none}.nav{margin-left:auto}.nav a{font-size:12px}.header-inner{gap:9px}.language{margin-left:0;padding-left:7px}.language select{max-width:100px;padding-right:2px}.wrap{width:calc(100% - 28px)}.hero-inner{padding:29px 20px 21px}.hero h1{font-size:38px}.hero-collection{gap:8px}.hero-app img{width:56px}.hero-app span{font-size:10px}.app-grid{grid-template-columns:1fr}.app-card{padding:19px 19px 17px}.card-title img{width:65px;height:65px}.card-title h3{font-size:22px}.category{font-size:13px}.app-card p{font-size:15px}.details{font-size:14px}.section-head h2{font-size:26px}}
 @media(max-width:360px){.nav{display:none}.language{margin-left:auto}.hero h1{font-size:33px}.hero-app span{font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Scroll stacking, adapted from the former homepage's overlapping panels.
+   On narrow screens the app cards themselves stack; on wider screens the
+   catalogue slides over the opening panel without changing the product grid. */
+@media (prefers-reduced-motion:no-preference) and (max-width:520px) and (min-height:500px){
+  .app-grid[data-stack]{
+    position:relative;
+    isolation:isolate;
+    gap:30px;
+    padding-bottom:14px;
+  }
+  .app-grid[data-stack] .app-card{
+    --stack-index:0;
+    --stack-cover:0;
+    position:sticky;
+    top:calc(76px + var(--stack-index) * 13px);
+    align-self:start;
+    z-index:1;
+    scroll-margin-top:8px;
+    transform-origin:50% 0;
+    transform:scale(calc(1 - var(--stack-cover) * .045));
+    filter:brightness(calc(1 - var(--stack-cover) * .10));
+    box-shadow:0 12px 30px -14px #132a46a0,0 2px 6px #132a4610;
+    transition:box-shadow .16s ease;
+  }
+  .app-grid[data-stack] .app-card:nth-child(2){--stack-index:1;z-index:2}
+  .app-grid[data-stack] .app-card:nth-child(3){--stack-index:2;z-index:3}
+  .app-grid[data-stack] .app-card:hover{
+    transform:scale(calc(1 - var(--stack-cover) * .045));
+  }
+  .app-grid[data-stack] .app-card:focus-within{
+    --stack-cover:0!important;
+    z-index:4;
+  }
+}
+@media (prefers-reduced-motion:no-preference) and (min-width:521px) and (min-height:580px){
+  main[data-hero-stack] .hero{
+    position:sticky;
+    top:88px;
+    z-index:0;
+  }
+  main[data-hero-stack] .hero-inner{
+    --stack-cover:0;
+    transform-origin:50% 0;
+    transform:scale(calc(1 - var(--stack-cover) * .035));
+    filter:brightness(calc(1 - var(--stack-cover) * .08));
+  }
+  main[data-hero-stack] .catalog{
+    position:relative;
+    z-index:1;
+    background:var(--paper);
+    border-radius:24px 24px 0 0;
+    box-shadow:0 -16px 30px -32px #11283a80;
+  }
+}
