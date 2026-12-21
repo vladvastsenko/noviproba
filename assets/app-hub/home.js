@@ -98,6 +98,7 @@ function apply(lang, automatic = false) {
   select.setAttribute("aria-label",t.language);
   const suiteLang = supportedSuite.has(lang) ? lang : "en";
   const suiteQueryLang = suiteLang === "nb" ? "no" : suiteLang;
+  document.querySelectorAll("[data-mynest-link]").forEach(a => { a.href = automatic ? "/mynest/" : "/mynest/?lang=" + encodeURIComponent(lang); });
   document.querySelectorAll("[data-suite-link]").forEach(a => {
     a.href = "/tarkastus/?lang=" + encodeURIComponent(suiteQueryLang) + (a.dataset.fragment ? "#" + a.dataset.fragment : "");
   });
