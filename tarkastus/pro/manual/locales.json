@@ -25,7 +25,7 @@
       ],
       [
         "Country of construction",
-        "Country references are saved with the report. Coverage varies by country and editor. The default applies only to new reports. Reference only. Verify local rules, project and product instructions; no automatic compliance."
+        "Country references are saved with the report. Coverage varies by country and editor. The default applies only to new reports. Reference only. Verify local rules, project and product instructions; no automatic compliance. If no country is selected for the site, materials can only be entered manually, even during an active Premium trial. To use a supported catalog, select the site’s actual country in Settings → General settings, then create a new report."
       ],
       [
         "Waterproofing inspection",
@@ -131,7 +131,7 @@
       ],
       [
         "Rakennuskohteen maa",
-        "Maakohtaiset viitteet tallentuvat raporttiin. Kattavuus vaihtelee maittain ja editoreittain. Oletus koskee vain uusia raportteja. Vain viitteeksi. Tarkista paikalliset vaatimukset, suunnitelma ja tuoteohjeet; ei automaattista vaatimustenmukaisuutta."
+        "Maakohtaiset viitteet tallentuvat raporttiin. Kattavuus vaihtelee maittain ja editoreittain. Oletus koskee vain uusia raportteja. Vain viitteeksi. Tarkista paikalliset vaatimukset, suunnitelma ja tuoteohjeet; ei automaattista vaatimustenmukaisuutta. Jos rakennuskohteen maata ei ole valittu, materiaalit voi syöttää vain käsin myös Premium-kokeilun aikana. Jos kohteen maassa on materiaaliluettelo käytettävissä, valitse kohteen maa kohdassa Asetukset → Yleiset asetukset ja luo uusi raportti."
       ],
       [
         "Valvontapöytäkirja",
@@ -237,7 +237,7 @@
       ],
       [
         "Byggobjektets land",
-        "Landets referenser sparas med rapporten. Täckningen varierar. Standardvalet gäller endast nya rapporter. Endast referens. Kontrollera lokala krav, projektering och produktanvisningar; ingen automatisk överensstämmelse."
+        "Landets referenser sparas med rapporten. Täckningen varierar. Standardvalet gäller endast nya rapporter. Endast referens. Kontrollera lokala krav, projektering och produktanvisningar; ingen automatisk överensstämmelse. Om byggobjektets land inte har valts kan material bara anges manuellt, även under provperioden för Premium. Om materialkatalogen stöds för landet, välj byggobjektets land under Inställningar → Allmänna inställningar och skapa sedan en ny rapport."
       ],
       [
         "Tätskiktskontroll",
@@ -343,7 +343,7 @@
       ],
       [
         "Byggeobjektets land",
-        "Landets referanser lagres med rapporten. Dekningen varierer. Standardvalget gjelder bare nye rapporter. Kun referanse. Kontroller lokale krav, prosjektering og produktanvisninger; ingen automatisk samsvarsvurdering."
+        "Landets referanser lagres med rapporten. Dekningen varierer. Standardvalget gjelder bare nye rapporter. Kun referanse. Kontroller lokale krav, prosjektering og produktanvisninger; ingen automatisk samsvarsvurdering. Hvis byggeobjektets land ikke er valgt, kan materialer bare legges inn manuelt, også i prøveperioden for Premium. Hvis materialkatalogen støttes for landet, velg byggeobjektets land under Innstillinger → Generelle innstillinger og opprett en ny rapport."
       ],
       [
         "Våtromskontroll",
@@ -449,7 +449,7 @@
       ],
       [
         "Byggeobjektets land",
-        "Landets referencer gemmes med rapporten. Dækningen varierer. Standardvalget gælder kun nye rapporter. Kun reference. Kontrollér lokale krav, projekt og produktvejledning; ingen automatisk overensstemmelse."
+        "Landets referencer gemmes med rapporten. Dækningen varierer. Standardvalget gælder kun nye rapporter. Kun reference. Kontrollér lokale krav, projekt og produktvejledning; ingen automatisk overensstemmelse. Hvis byggeobjektets land ikke er valgt, kan materialer kun indtastes manuelt, også i prøveperioden for Premium. Hvis materialekataloget understøttes for landet, skal du vælge byggeobjektets land under Indstillinger → Generelle indstillinger og oprette en ny rapport."
       ],
       [
         "Vådrumskontrol",
@@ -555,7 +555,7 @@
       ],
       [
         "Ehitusobjekti riik",
-        "Riigi viited salvestatakse aruandega. Katvus erineb riigiti ja redaktoriti. Vaikevalik kehtib vaid uutele aruannetele. Ainult viiteks. Kontrolli kohalikke nõudeid, projekti ja tootejuhiseid; automaatset vastavuskinnitust pole."
+        "Riigi viited salvestatakse aruandega. Katvus erineb riigiti ja redaktoriti. Vaikevalik kehtib vaid uutele aruannetele. Ainult viiteks. Kontrolli kohalikke nõudeid, projekti ja tootejuhiseid; automaatset vastavuskinnitust pole. Kui ehitusobjekti riik on valimata, saab materjale sisestada ainult käsitsi ka Premiumi prooviperioodil. Kui riigis on materjalikataloog saadaval, vali objekti tegelik riik menüüs Seaded → Üldseaded ja loo uus aruanne."
       ],
       [
         "Hüdroisolatsiooni kontroll",
@@ -661,7 +661,7 @@
       ],
       [
         "Būvobjekta valsts",
-        "Valsts atsauces saglabā kopā ar pārskatu. Pārklājums atšķiras. Noklusējums attiecas tikai uz jauniem pārskatiem. Tikai atsaucei. Pārbaudiet vietējās prasības, projektu un produktu instrukcijas; nav automātiskas atbilstības."
+        "Valsts atsauces saglabā kopā ar pārskatu. Pārklājums atšķiras. Noklusējums attiecas tikai uz jauniem pārskatiem. Tikai atsaucei. Pārbaudiet vietējās prasības, projektu un produktu instrukcijas; nav automātiskas atbilstības. Ja būvobjekta valsts nav izvēlēta, materiālus var ievadīt tikai manuāli, arī Premium izmēģinājuma periodā. Ja attiecīgajā valstī ir pieejams materiālu katalogs, sadaļā Iestatījumi → Vispārīgie iestatījumi izvēlieties būvobjekta valsti un izveidojiet jaunu pārskatu."
       ],
       [
         "Hidroizolācijas pārbaude",
@@ -767,7 +767,7 @@
       ],
       [
         "Statybos objekto šalis",
-        "Šalies nuorodos saugomos su ataskaita. Aprėptis skiriasi. Numatytoji parinktis taikoma tik naujoms ataskaitoms. Tik informacinė nuoroda. Tikrinkite vietinius reikalavimus, projektą ir produktų instrukcijas; automatinės atitikties nėra."
+        "Šalies nuorodos saugomos su ataskaita. Aprėptis skiriasi. Numatytoji parinktis taikoma tik naujoms ataskaitoms. Tik informacinė nuoroda. Tikrinkite vietinius reikalavimus, projektą ir produktų instrukcijas; automatinės atitikties nėra. Jei statybos objekto šalis nepasirinkta, medžiagas galima įvesti tik rankiniu būdu, net per „Premium“ bandomąjį laikotarpį. Jei toje šalyje medžiagų katalogas prieinamas, pasirinkite objekto šalį skiltyje Nustatymai → Bendrieji nustatymai ir sukurkite naują ataskaitą."
       ],
       [
         "Hidroizoliacijos patikra",
@@ -873,7 +873,7 @@
       ],
       [
         "Страна и местные требования",
-        "Страна по умолчанию задаётся в настройках для новых отчётов. От неё зависят доступные справочные материалы, а не язык документа. Страна не печатается в PDF. Каталоги и справки не заменяют нормы, проект и действующие инструкции производителя."
+        "Страна по умолчанию задаётся в настройках для новых отчётов. От неё зависят доступные справочные материалы, а не язык документа. Страна не печатается в PDF. Каталоги и справки не заменяют нормы, проект и действующие инструкции производителя. Если страна строительного объекта не выбрана, материалы можно ввести только вручную, даже во время пробного периода Premium. Чтобы пользоваться каталогом, если он доступен для вашей страны, выберите фактическую страну объекта в разделе «Настройки → Общие настройки» и создайте новый отчёт."
       ],
       [
         "Контроль гидроизоляции",
@@ -979,7 +979,7 @@
       ],
       [
         "Pays du chantier",
-        "Les références nationales sont enregistrées avec le rapport. La couverture varie. Le réglage par défaut concerne les nouveaux rapports. À titre de référence. Vérifiez règles locales, projet et instructions du produit ; aucune conformité automatique."
+        "Les références nationales sont enregistrées avec le rapport. La couverture varie. Le réglage par défaut concerne les nouveaux rapports. À titre de référence. Vérifiez règles locales, projet et instructions du produit ; aucune conformité automatique. Si le pays du chantier n’est pas sélectionné, la saisie des matériaux se fait uniquement à la main, même pendant l’essai de Premium. Si un catalogue est disponible pour ce pays, sélectionnez le pays du chantier dans Paramètres → Paramètres généraux, puis créez un nouveau rapport."
       ],
       [
         "Contrôle d’étanchéité",
@@ -1085,7 +1085,7 @@
       ],
       [
         "País de la obra",
-        "Las referencias nacionales se guardan con el informe. La cobertura varía. El valor predeterminado solo se aplica a informes nuevos. Solo referencia. Compruebe normas locales, proyecto e instrucciones del producto; no hay conformidad automática."
+        "Las referencias nacionales se guardan con el informe. La cobertura varía. El valor predeterminado solo se aplica a informes nuevos. Solo referencia. Compruebe normas locales, proyecto e instrucciones del producto; no hay conformidad automática. Si no se ha seleccionado el país de la obra, los materiales solo se pueden introducir manualmente, incluso durante la prueba de Premium. Si hay un catálogo para ese país, selecciona el país de la obra en Ajustes → Ajustes generales y crea un informe nuevo."
       ],
       [
         "Control de impermeabilización",
@@ -1191,7 +1191,7 @@
       ],
       [
         "Paese del cantiere",
-        "I riferimenti nazionali sono salvati con il rapporto. La copertura varia. Il valore predefinito vale solo per nuovi rapporti. Solo riferimento. Verificare regole locali, progetto e istruzioni del prodotto; nessuna conformità automatica."
+        "I riferimenti nazionali sono salvati con il rapporto. La copertura varia. Il valore predefinito vale solo per nuovi rapporti. Solo riferimento. Verificare regole locali, progetto e istruzioni del prodotto; nessuna conformità automatica. Se non hai selezionato il Paese del cantiere, puoi inserire i materiali solo a mano, anche durante il periodo di prova di Premium. Se il catalogo è disponibile per quel Paese, selezionalo in Impostazioni → Impostazioni generali e crea un nuovo rapporto."
       ],
       [
         "Controllo impermeabilizzazione",
@@ -1297,7 +1297,7 @@
       ],
       [
         "Land des Bauobjekts",
-        "Landesreferenzen werden mit dem Bericht gespeichert. Die Abdeckung variiert. Die Voreinstellung gilt nur für neue Berichte. Nur Referenz. Lokale Regeln, Planung und Produktanweisungen prüfen; keine automatische Konformität."
+        "Landesreferenzen werden mit dem Bericht gespeichert. Die Abdeckung variiert. Die Voreinstellung gilt nur für neue Berichte. Nur Referenz. Lokale Regeln, Planung und Produktanweisungen prüfen; keine automatische Konformität. Wenn kein Land für das Bauobjekt ausgewählt ist, lassen sich Materialien auch während des Premium-Testzeitraums nur manuell eingeben. Ist für das Land ein Materialkatalog verfügbar, wähle das Land des Bauobjekts unter Einstellungen → Allgemeine Einstellungen und erstelle einen neuen Bericht."
       ],
       [
         "Abdichtungsprüfung",
@@ -1403,7 +1403,7 @@
       ],
       [
         "Kraj obiektu budowlanego",
-        "Odniesienia krajowe są zapisywane z raportem. Zakres jest różny. Ustawienie domyślne dotyczy tylko nowych raportów. Tylko informacyjnie. Sprawdź lokalne wymagania, projekt i instrukcje produktu; brak automatycznej zgodności."
+        "Odniesienia krajowe są zapisywane z raportem. Zakres jest różny. Ustawienie domyślne dotyczy tylko nowych raportów. Tylko informacyjnie. Sprawdź lokalne wymagania, projekt i instrukcje produktu; brak automatycznej zgodności. Jeśli nie wybrano kraju obiektu budowlanego, materiały można wprowadzać tylko ręcznie, również w okresie próbnym Premium. Jeśli katalog jest dostępny dla danego kraju, wybierz kraj obiektu w Ustawieniach → Ustawieniach ogólnych i utwórz nowy raport."
       ],
       [
         "Kontrola hydroizolacji",
@@ -1509,7 +1509,7 @@
       ],
       [
         "País da obra",
-        "As referências nacionais são guardadas com o relatório. A cobertura varia. A predefinição aplica-se apenas a relatórios novos. Apenas para referência. Verifique as normas locais, o projeto e as instruções dos produtos; não há conformidade automática."
+        "As referências nacionais são guardadas com o relatório. A cobertura varia. A predefinição aplica-se apenas a relatórios novos. Apenas para referência. Verifique as normas locais, o projeto e as instruções dos produtos; não há conformidade automática. Se não selecionar o país da obra, só é possível introduzir materiais manualmente, mesmo durante o período de teste do Premium. Se o catálogo estiver disponível nesse país, selecione o país da obra em Definições → Definições gerais e crie um novo relatório."
       ],
       [
         "Inspeção da impermeabilização",
@@ -1615,7 +1615,7 @@
       ],
       [
         "Země stavby",
-        "Národní odkazy se ukládají s protokolem. Pokrytí se liší. Výchozí volba platí jen pro nové protokoly. Pouze pro informaci. Ověřte místní předpisy, projekt a pokyny k výrobkům; nejde o automatické potvrzení shody."
+        "Národní odkazy se ukládají s protokolem. Pokrytí se liší. Výchozí volba platí jen pro nové protokoly. Pouze pro informaci. Ověřte místní předpisy, projekt a pokyny k výrobkům; nejde o automatické potvrzení shody. Pokud není vybraná země stavby, lze materiály zadávat pouze ručně, a to i během zkušebního období Premium. Pokud je pro danou zemi katalog k dispozici, vyberte zemi stavby v části Nastavení → Obecná nastavení a vytvořte nový protokol."
       ],
       [
         "Kontrola hydroizolace",
@@ -1721,7 +1721,7 @@
       ],
       [
         "Țara șantierului",
-        "Referințele naționale se salvează cu raportul. Acoperirea diferă. Setarea implicită se aplică numai rapoartelor noi. Doar ca referință. Verificați reglementările locale, proiectul și instrucțiunile produselor; conformitatea nu este stabilită automat."
+        "Referințele naționale se salvează cu raportul. Acoperirea diferă. Setarea implicită se aplică numai rapoartelor noi. Doar ca referință. Verificați reglementările locale, proiectul și instrucțiunile produselor; conformitatea nu este stabilită automat. Dacă nu este selectată țara șantierului, materialele pot fi introduse doar manual, inclusiv în perioada de probă Premium. Dacă există un catalog pentru țara respectivă, selectați țara șantierului în Setări → Setări generale, apoi creați un raport nou."
       ],
       [
         "Inspecția hidroizolației",
@@ -1827,7 +1827,7 @@
       ],
       [
         "Az építkezés országa",
-        "Az ország hivatkozásai a jelentéssel mentődnek. A lefedettség eltérő. Az alapbeállítás csak új jelentésekre vonatkozik. Csak tájékoztatásul. Ellenőrizze a helyi előírásokat, a tervet és a termékutasításokat; nincs automatikus megfelelőség."
+        "Az ország hivatkozásai a jelentéssel mentődnek. A lefedettség eltérő. Az alapbeállítás csak új jelentésekre vonatkozik. Csak tájékoztatásul. Ellenőrizze a helyi előírásokat, a tervet és a termékutasításokat; nincs automatikus megfelelőség. Ha az építkezés országa nincs kiválasztva, az anyagokat a Premium próbaidőszakában is csak kézzel lehet megadni. Ha az adott országhoz elérhető anyagkatalógus, válaszd ki az építkezés országát a Beállítások → Általános beállítások menüben, majd hozz létre új jelentést."
       ],
       [
         "Vízszigetelési ellenőrzés",
@@ -1933,7 +1933,7 @@
       ],
       [
         "Χώρα του έργου",
-        "Οι εθνικές αναφορές αποθηκεύονται με την έκθεση. Η κάλυψη διαφέρει. Η προεπιλογή ισχύει μόνο για νέες εκθέσεις. Μόνο ως αναφορά. Ελέγξτε τους τοπικούς κανόνες, τη μελέτη και τις οδηγίες προϊόντων· δεν υπάρχει αυτόματη πιστοποίηση συμμόρφωσης."
+        "Οι εθνικές αναφορές αποθηκεύονται με την έκθεση. Η κάλυψη διαφέρει. Η προεπιλογή ισχύει μόνο για νέες εκθέσεις. Μόνο ως αναφορά. Ελέγξτε τους τοπικούς κανόνες, τη μελέτη και τις οδηγίες προϊόντων· δεν υπάρχει αυτόματη πιστοποίηση συμμόρφωσης. Αν δεν έχει επιλεγεί η χώρα του έργου, τα υλικά καταχωρίζονται μόνο χειροκίνητα, ακόμη και κατά τη δοκιμαστική περίοδο του Premium. Αν υπάρχει κατάλογος για τη συγκεκριμένη χώρα, επιλέξτε τη χώρα του έργου στις Ρυθμίσεις → Γενικές ρυθμίσεις και δημιουργήστε νέα έκθεση."
       ],
       [
         "Έλεγχος στεγάνωσης",
@@ -2039,7 +2039,7 @@
       ],
       [
         "Krajina stavby",
-        "Národné odkazy sa ukladajú s protokolom. Pokrytie sa líši. Predvolená voľba platí len pre nové protokoly. Len informatívne. Overte miestne predpisy, projekt a pokyny k výrobkom; nejde o automatické potvrdenie zhody."
+        "Národné odkazy sa ukladajú s protokolom. Pokrytie sa líši. Predvolená voľba platí len pre nové protokoly. Len informatívne. Overte miestne predpisy, projekt a pokyny k výrobkom; nejde o automatické potvrdenie zhody. Ak nie je vybraná krajina stavby, materiály možno zadávať len ručne, aj počas skúšobného obdobia Premium. Ak je pre danú krajinu dostupný katalóg, vyberte krajinu stavby v časti Nastavenia → Všeobecné nastavenia a vytvorte nový protokol."
       ],
       [
         "Kontrola hydroizolácie",
@@ -2145,7 +2145,7 @@
       ],
       [
         "Държава на строителния обект",
-        "Националните справки се съхраняват с доклада. Покритието е различно. Настройката по подразбиране важи само за нови доклади. Само за справка. Проверете местните изисквания, проекта и инструкциите за продуктите; няма автоматично потвърждение за съответствие."
+        "Националните справки се съхраняват с доклада. Покритието е различно. Настройката по подразбиране важи само за нови доклади. Само за справка. Проверете местните изисквания, проекта и инструкциите за продуктите; няма автоматично потвърждение за съответствие. Ако не е избрана държава на строителния обект, материалите могат да се въвеждат само ръчно, дори през пробния период на Premium. Ако за тази държава има каталог, изберете държавата на обекта в „Настройки → Общи настройки“ и създайте нов доклад."
       ],
       [
         "Проверка на хидроизолация",
@@ -2251,7 +2251,7 @@
       ],
       [
         "Država gradilišta",
-        "Nacionalne reference spremaju se s izvještajem. Pokrivenost varira. Zadana postavka vrijedi samo za nove izvještaje. Samo informativno. Provjerite lokalne propise, projekt i upute za proizvode; nema automatske potvrde sukladnosti."
+        "Nacionalne reference spremaju se s izvještajem. Pokrivenost varira. Zadana postavka vrijedi samo za nove izvještaje. Samo informativno. Provjerite lokalne propise, projekt i upute za proizvode; nema automatske potvrde sukladnosti. Ako nije odabrana država gradilišta, materijali se mogu unositi samo ručno, čak i tijekom probnog razdoblja za Premium. Ako je katalog dostupan za tu državu, odaberite državu gradilišta u izborniku Postavke → Opće postavke i izradite novi izvještaj."
       ],
       [
         "Kontrola hidroizolacije",
@@ -2357,7 +2357,7 @@
       ],
       [
         "Država gradbišča",
-        "Nacionalne reference se shranijo s poročilom. Pokritost se razlikuje. Privzeta nastavitev velja samo za nova poročila. Samo za informacijo. Preverite lokalne predpise, projekt in navodila za izdelke; skladnost ni samodejno potrjena."
+        "Nacionalne reference se shranijo s poročilom. Pokritost se razlikuje. Privzeta nastavitev velja samo za nova poročila. Samo za informacijo. Preverite lokalne predpise, projekt in navodila za izdelke; skladnost ni samodejno potrjena. Če država gradbišča ni izbrana, lahko materiale vnašate samo ročno, tudi med preskusnim obdobjem za Premium. Če je katalog na voljo za to državo, izberite državo gradbišča v razdelku Nastavitve → Splošne nastavitve in ustvarite novo poročilo."
       ],
       [
         "Pregled hidroizolacije",
@@ -2463,7 +2463,7 @@
       ],
       [
         "Країна будівельного об’єкта",
-        "Національні довідкові дані зберігаються зі звітом. Покриття різниться. Типове налаштування діє лише для нових звітів. Лише для довідки. Перевірте місцеві норми, проєкт та інструкції до виробів; відповідність не підтверджується автоматично."
+        "Національні довідкові дані зберігаються зі звітом. Покриття різниться. Типове налаштування діє лише для нових звітів. Лише для довідки. Перевірте місцеві норми, проєкт та інструкції до виробів; відповідність не підтверджується автоматично. Якщо країну будівельного об’єкта не вибрано, матеріали можна вводити лише вручну, навіть під час пробного періоду Premium. Якщо для цієї країни доступний каталог, виберіть країну об’єкта в розділі «Налаштування → Загальні налаштування» та створіть новий звіт."
       ],
       [
         "Контроль гідроізоляції",
@@ -2569,7 +2569,7 @@
       ],
       [
         "Land framkvæmdar",
-        "Landstilvísanir eru vistaðar með skýrslunni. Umfang er mismunandi. Sjálfgefin stilling gildir aðeins fyrir nýjar skýrslur. Aðeins til viðmiðunar. Athugaðu staðbundnar reglur, hönnun og vöruleiðbeiningar; samræmi er ekki staðfest sjálfkrafa."
+        "Landstilvísanir eru vistaðar með skýrslunni. Umfang er mismunandi. Sjálfgefin stilling gildir aðeins fyrir nýjar skýrslur. Aðeins til viðmiðunar. Athugaðu staðbundnar reglur, hönnun og vöruleiðbeiningar; samræmi er ekki staðfest sjálfkrafa. Ef land framkvæmdar hefur ekki verið valið er aðeins hægt að færa efni inn handvirkt, jafnvel á prufutíma Premium. Ef efnisskrá er í boði fyrir landið skaltu velja land framkvæmdar í Stillingar → Almennar stillingar og búa til nýja skýrslu."
       ],
       [
         "Skoðun vatnsþéttingar",
