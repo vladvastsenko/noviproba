@@ -44,15 +44,37 @@ Object.entries(raw).forEach(([lang, value]) => {
   translations[lang] = Object.fromEntries(keys.map((key,i) => [key, values[i]]));
 });
 const select = document.getElementById("language");
-const storageKey = "vladi-home-language";
+// Store only an explicit user preference, never an automatically detected language.
+// The previous key could contain an automatic guess, so use a separate key.
+const storageKey = "vladi-home-language-manual";
+const automaticLabels = {
+  en:"Auto",fi:"Auto",ru:"Авто",et:"Auto",sv:"Auto",nb:"Auto",da:"Auto",de:"Auto",fr:"Auto",
+  es:"Auto",it:"Auto",pt:"Auto",nl:"Auto",pl:"Auto",lt:"Auto",lv:"Auto",cs:"Auto",sk:"Auto",
+  hu:"Auto",ro:"Auto",bg:"Авто",hr:"Auto",sl:"Auto",el:"Αυτόμ.",uk:"Авто"
+};
+const autoOption = document.createElement("option");
+autoOption.value = "auto";
+select.prepend(autoOption);
 const normalized = (s) => {
-  const k = String(s || "").toLowerCase().split("-")[0];
+  const k = String(s || "").trim().toLowerCase().split(/[-_]/)[0];
   return k === "no" || k === "nn" ? "nb" : k;
 };
 const choose = (s) => Object.hasOwn(translations, normalized(s)) ? normalized(s) : null;
 const supportedSuite = new Set(["en","fi","sv","nb","da","et","lv","lt","ru","fr","es","it","de","pl"]);
 function readStorage(){try{return localStorage.getItem(storageKey)}catch{return null}}
 function storeLang(lang){try{localStorage.setItem(storageKey,lang)}catch{}}
+function clearLang(){try{localStorage.removeItem(storageKey)}catch{}}
+function browserLanguage(){
+  const preferences = Array.from(navigator.languages || []);
+  if (navigator.language) preferences.push(navigator.language);
+  return preferences.map(choose).find(Boolean) || "en";
+}
+function updateLanguageUrl(lang){
+  const url = new URL(location.href);
+  if (lang) url.searchParams.set("lang", lang);
+  else url.searchParams.delete("lang");
+  history.replaceState(null, "", url);
+}
 function isPublicStore(url){
   if (!url) return false;
   try {
@@ -60,14 +82,19 @@ function isPublicStore(url){
     return u.protocol === "https:" && ((u.hostname === "play.google.com" && u.pathname === "/store/apps/details" && u.searchParams.has("id")) || (u.hostname === "apps.apple.com" && u.pathname.includes("/app/")));
   } catch {return false}
 }
-function apply(lang, updateUrl = false) {
+function apply(lang, automatic = false) {
   lang = choose(lang) || "en";
   const t = translations[lang];
   document.documentElement.lang = lang;
   document.title = "Vladi.fi — " + t.heading1 + " " + t.heading2;
   document.querySelectorAll("[data-t]").forEach(el => { const key = el.dataset.t; if (t[key]) el.textContent = t[key]; });
   document.querySelector('meta[name="description"]').setAttribute("content", t.intro);
-  select.value = lang;
+  const languageOption = Array.from(select.options).find(option => option.value === lang);
+  const automaticLabel = automaticLabels[lang] || automaticLabels.en;
+  autoOption.textContent = automatic && languageOption
+    ? languageOption.textContent + " · " + automaticLabel
+    : "🌐 " + automaticLabel;
+  select.value = automatic ? "auto" : lang;
   select.setAttribute("aria-label",t.language);
   const suiteLang = supportedSuite.has(lang) ? lang : "en";
   const suiteQueryLang = suiteLang === "nb" ? "no" : suiteLang;
@@ -92,17 +119,28 @@ function apply(lang, updateUrl = false) {
     status.textContent = valid.length ? t.available : t[r.state];
     card.querySelector(".release").classList.toggle("available",valid.length>0);
   });
-  storeLang(lang);
-  if (updateUrl) {
-    const url = new URL(location.href);
-    url.searchParams.set("lang", lang);
-    history.replaceState(null,"",url);
-  }
 }
-const requested = choose(new URL(location.href).searchParams.get("lang"));
-const browser = (navigator.languages || [navigator.language]).map(choose).find(Boolean);
-apply(requested || choose(readStorage()) || browser || "en");
-select.addEventListener("change",()=>apply(select.value,true));
+// Explicit valid links override a saved preference. Otherwise use the manual
+// choice, the first supported browser language, or English as the final fallback.
+const requested = new URL(location.href).searchParams.get("lang");
+const manual = requested === "auto" ? null : choose(requested) || choose(readStorage());
+apply(manual || browserLanguage(), !manual);
+select.addEventListener("change", () => {
+  if (select.value === "auto") {
+    clearLang();
+    updateLanguageUrl(null);
+    apply(browserLanguage(), true);
+  } else {
+    const chosen = choose(select.value);
+    if (!chosen) return;
+    storeLang(chosen);
+    updateLanguageUrl(chosen);
+    apply(chosen);
+  }
+});
+window.addEventListener("languagechange", () => {
+  if (select.value === "auto") apply(browserLanguage(), true);
+});
 
 // Scroll-linked overlap: cards remain normal flow elements and the next card
 // covers the previous one. Only the already-covered card shrinks slightly.
