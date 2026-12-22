@@ -86,7 +86,7 @@ function apply(lang, automatic = false) {
   lang = choose(lang) || "en";
   const t = translations[lang];
   document.documentElement.lang = lang;
-  document.title = "Vladi.fi — " + t.heading1 + " " + t.heading2;
+  document.title = "Vladi MobileTools&Vision";
   document.querySelectorAll("[data-t]").forEach(el => { const key = el.dataset.t; if (t[key]) el.textContent = t[key]; });
   document.querySelector('meta[name="description"]').setAttribute("content", t.intro);
   const languageOption = Array.from(select.options).find(option => option.value === lang);

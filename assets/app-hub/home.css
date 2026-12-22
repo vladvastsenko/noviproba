@@ -152,3 +152,11 @@ footer{background:#fff;border-top:1px solid var(--line)}
   .social-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%)}
 }
 @media(max-width:760px){.social-links{margin-bottom:18px}}
+
+/* Shared brand lockup: keep the name and expansion legible on mobile. */
+.brand-lockup{display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px;letter-spacing:normal;line-height:1.05}
+.brand-name{font-size:clamp(21px,2.4vw,27px);font-weight:840;letter-spacing:-.7px}
+.brand-expansion{font-size:13px;font-weight:550;letter-spacing:-.15px;color:var(--ink)}
+.brand-expansion strong{font-weight:850;color:var(--blue)}
+.footer-brand .brand-name{font-size:24px}
+@media(max-width:520px){.brand-lockup{gap:2px}.brand-name{font-size:21px}.brand-expansion{font-size:11px}.wordmark .mark{flex:none}.nav a{white-space:normal}.nav{min-width:0}}
