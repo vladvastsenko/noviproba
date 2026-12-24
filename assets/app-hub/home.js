@@ -2,10 +2,10 @@
 // Keep the catalogue states in one place. Add public store listing URLs only once
 // the corresponding app is released. Never put internal-testing invitation links here.
 const releases = {
-  cloud:      { state: "testing",     android: null, ios: null },
-  pro:        { state: "testing",     android: null, ios: null },
-  site:       { state: "testing",     android: null, ios: null },
-  mynest:     { state: "testing",     android: null, ios: null },
+  cloud:      { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.tarkastuscloud", ios: null },
+  pro:        { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.tarkastuspro", ios: null },
+  site:       { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.tarkastussite", ios: null },
+  mynest:     { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.mynest", ios: null },
   renovateit: { state: "preparation", android: null, ios: null },
   makeit:     { state: "unannounced", android: null, ios: null }
 };
@@ -110,10 +110,33 @@ function apply(lang, automatic = false) {
     stores.replaceChildren();
     for (const [label,url] of valid) {
       const a = document.createElement("a");
-      a.className = "store-button";
       a.href = url;
-      a.textContent = label;
       a.setAttribute("aria-label",card.querySelector("h3").textContent + " — " + label);
+      if (label === "Google Play") {
+        // Use Google's unmodified, localized download badge (with its own clear space).
+        const base = "https://play.google.com/intl/en_us/badges/static/images/badges/";
+        const badgeLang = lang === "nb" ? "no" : lang === "uk" ? "en" : lang;
+        const img = document.createElement("img");
+        img.alt = "Google Play";
+        img.width = 164;
+        img.height = 63;
+        img.style.cssText = "display:block;width:164px;max-width:100%;height:auto";
+        img.referrerPolicy = "no-referrer";
+        a.style.cssText = "display:inline-flex;max-width:100%;align-items:center";
+        img.addEventListener("error", () => {
+          if (img.src !== base + "en_badge_web_generic.png") {
+            img.src = base + "en_badge_web_generic.png";
+          } else {
+            a.className = "store-button";
+            a.textContent = label;
+          }
+        });
+        img.src = base + badgeLang + "_badge_web_generic.png";
+        a.append(img);
+      } else {
+        a.className = "store-button";
+        a.textContent = label;
+      }
       stores.append(a);
     }
     stores.hidden = valid.length === 0;
