@@ -39,3 +39,86 @@ if(fixed){
  }
 }
 })();
+
+
+// Official Play download badges for the published app landing pages.
+// The locale routing above is independent of the store links below.
+(()=>{
+  "use strict";
+  const html=document.documentElement;
+  const kind=html.dataset.seoKind;
+  if(kind!=="suite"&&kind!=="mynest")return;
+  const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest"};
+  const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest"};
+  const base="https://play.google.com/intl/en_us/badges/static/images/badges/";
+  const localized=new Set(["en","fi","ru","et","sv","no","da","de","fr","es","it","pt","nl","pl","lt","lv","cs","sk","hu","ro","bg","hr","sl","el"]);
+  const asset=()=>{
+    const raw=html.lang.toLowerCase().split(/[-_]/)[0];
+    const lang=raw==="nb"||raw==="nn"?"no":raw;
+    return base+(localized.has(lang)?lang:"en")+"_badge_web_generic.png";
+  };
+  const url=app=>"https://play.google.com/store/apps/details?id="+packages[app];
+  function badge(app){
+    const a=document.createElement("a");
+    a.dataset.playBadge=app;
+    a.href=url(app);
+    a.setAttribute("aria-label",names[app]+" — Google Play");
+    a.style.cssText="display:inline-flex;align-items:center;max-width:100%;margin:8px 0;text-decoration:none";
+    const img=document.createElement("img");
+    img.alt="Google Play";
+    img.width=164;img.height=63;
+    img.style.cssText="display:block;width:164px;max-width:100%;height:auto;aspect-ratio:auto;object-fit:contain;box-shadow:none;border-radius:0";
+    img.referrerPolicy="no-referrer";
+    img.addEventListener("error",()=>{
+      const fallback=base+"en_badge_web_generic.png";
+      if(img.src!==fallback)img.src=fallback;
+      else{a.textContent="Google Play";a.style.cssText+=";padding:10px 16px;background:#141414;color:white;border-radius:6px;font-weight:700";}
+    });
+    img.src=asset();
+    a.append(img);
+    return a;
+  }
+  function place(parent,app){
+    if(!parent||parent.querySelector('[data-play-badge="'+app+'"]'))return;
+    parent.append(badge(app));
+  }
+  function textOnly(el,value){
+    if(!el)return;
+    const comment=[...el.childNodes].find(n=>n.nodeType===8);
+    const text=comment&&comment.nextSibling;
+    if(text&&text.nodeType===3){if(text.nodeValue!==value)text.nodeValue=value;}
+    else if(el.textContent!==value)el.textContent=value;
+  }
+  function update(){
+    if(kind==="suite"){
+      for(const app of ["cloud","pro","site"]){
+        const copy=document.querySelector("#"+app+" .copy");
+        if(copy&&!copy.querySelector("[data-play-badge]")){
+          const h=copy.querySelector("h3");
+          if(h)h.insertAdjacentElement("afterend",badge(app));else place(copy,app);
+        }
+      }
+      textOnly(document.querySelector("#site .site-status"),"Android · Google Play");
+      // The fifth FAQ refers specifically to Tarkastus Site availability.
+      const faq=document.querySelectorAll("#faq details")[4];
+      if(faq){
+        const p=faq.querySelector("p");
+        if(p&&!p.querySelector("[data-play-badge]")){p.replaceChildren();place(p,"site");}
+      }
+    }else{
+      place(document.querySelector(".hero .actions"),"mynest");
+      place(document.querySelector("#availability .actions"),"mynest");
+      textOnly(document.querySelector("#availability .eyebrow"),"Android · Google Play");
+      // The final FAQ asks where to download MyNest; show the actual download.
+      const faq=[...document.querySelectorAll("#faq details")].at(-1);
+      const answer=faq&&faq.querySelector("p");
+      if(answer&&!answer.querySelector("[data-play-badge]")){answer.replaceChildren();place(answer,"mynest");}
+      const lead=document.querySelector("#availability .last-box > div > p:not(.eyebrow)");
+      textOnly(lead,"MyNest · Google Play");
+    }
+    const src=asset();
+    document.querySelectorAll("[data-play-badge] img").forEach(img=>{if(img.getAttribute("src")!==src)img.src=src;});
+  }
+  update();
+  new MutationObserver(update).observe(html,{attributes:true,attributeFilter:["lang"]});
+})();
