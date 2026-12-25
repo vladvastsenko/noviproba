@@ -47,9 +47,9 @@ if(fixed){
   "use strict";
   const html=document.documentElement;
   const kind=html.dataset.seoKind;
-  if(kind!=="suite"&&kind!=="mynest")return;
-  const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest"};
-  const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest"};
+  if(kind!=="suite"&&kind!=="mynest"&&kind!=="renovateit")return;
+  const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest",renovateit:"fi.vladi.renovateit"};
+  const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest",renovateit:"RenovateIt"};
   const base="https://play.google.com/intl/en_us/badges/static/images/badges/";
   const localized=new Set(["en","fi","ru","et","sv","no","da","de","fr","es","it","pt","nl","pl","lt","lv","cs","sk","hu","ro","bg","hr","sl","el"]);
   const asset=()=>{
@@ -105,6 +105,8 @@ if(fixed){
         const p=faq.querySelector("p");
         if(p&&!p.querySelector("[data-play-badge]")){p.replaceChildren();place(p,"site");}
       }
+    }else if(kind==="renovateit"){
+      place(document.querySelector(".hero .wrap > div"),"renovateit");
     }else{
       place(document.querySelector(".hero .actions"),"mynest");
       place(document.querySelector("#availability .actions"),"mynest");
