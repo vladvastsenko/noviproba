@@ -47,7 +47,8 @@ if(fixed){
   "use strict";
   const html=document.documentElement;
   const kind=html.dataset.seoKind;
-  if(kind!=="suite"&&kind!=="mynest"&&kind!=="renovateit"&&kind!=="makeit")return;
+  const fixedHome=kind==="home"&&Boolean(html.dataset.seoLang);
+  if(!fixedHome&&kind!=="suite"&&kind!=="mynest"&&kind!=="renovateit"&&kind!=="makeit")return;
   const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest",renovateit:"fi.vladi.renovateit",makeit:"fi.vladi.makeit"};
   const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest",renovateit:"RenovateIt",makeit:"MakeIt"};
   const base="https://play.google.com/intl/en_us/badges/static/images/badges/";
@@ -90,7 +91,15 @@ if(fixed){
     else if(el.textContent!==value)el.textContent=value;
   }
   function update(){
-    if(kind==="suite"){
+    if(fixedHome){
+      for(const app of Object.keys(packages)){
+        const card=document.querySelector('[data-app="'+app+'"]');
+        if(!card)continue;
+        const stores=card.querySelector("[data-stores]");
+        if(stores){place(stores,app);stores.hidden=false;}
+        textOnly(card.querySelector("[data-release]"),"Android · Google Play");
+      }
+    }else if(kind==="suite"){
       for(const app of ["cloud","pro","site"]){
         const copy=document.querySelector("#"+app+" .copy");
         if(copy&&!copy.querySelector("[data-play-badge]")){
