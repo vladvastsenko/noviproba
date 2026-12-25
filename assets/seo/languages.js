@@ -47,9 +47,9 @@ if(fixed){
   "use strict";
   const html=document.documentElement;
   const kind=html.dataset.seoKind;
-  if(kind!=="suite"&&kind!=="mynest"&&kind!=="renovateit")return;
-  const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest",renovateit:"fi.vladi.renovateit"};
-  const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest",renovateit:"RenovateIt"};
+  if(kind!=="suite"&&kind!=="mynest"&&kind!=="renovateit"&&kind!=="makeit")return;
+  const packages={cloud:"fi.vladi.tarkastuscloud",pro:"fi.vladi.tarkastuspro",site:"fi.vladi.tarkastussite",mynest:"fi.vladi.mynest",renovateit:"fi.vladi.renovateit",makeit:"fi.vladi.makeit"};
+  const names={cloud:"Tarkastus Cloud",pro:"Tarkastus Pro",site:"Tarkastus Site",mynest:"MyNest",renovateit:"RenovateIt",makeit:"MakeIt"};
   const base="https://play.google.com/intl/en_us/badges/static/images/badges/";
   const localized=new Set(["en","fi","ru","et","sv","no","da","de","fr","es","it","pt","nl","pl","lt","lv","cs","sk","hu","ro","bg","hr","sl","el"]);
   const asset=()=>{
@@ -107,6 +107,15 @@ if(fixed){
       }
     }else if(kind==="renovateit"){
       place(document.querySelector(".hero .wrap > div"),"renovateit");
+    }else if(kind==="makeit"){
+      for(const section of document.querySelectorAll(".intro,.closing")){
+        if(section.querySelector('[data-play-badge="makeit"]'))continue;
+        const row=document.createElement("div");
+        const link=badge("makeit");
+        link.querySelector("img").style.margin="0";
+        row.append(link);
+        section.append(row);
+      }
     }else{
       place(document.querySelector(".hero .actions"),"mynest");
       place(document.querySelector("#availability .actions"),"mynest");
