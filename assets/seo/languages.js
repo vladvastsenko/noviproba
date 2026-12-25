@@ -133,3 +133,20 @@ if(fixed){
   update();
   new MutationObserver(update).observe(html,{attributes:true,attributeFilter:["lang"]});
 })();
+
+// Developer's Google Play profile, styled to match the social icons.
+(()=>{
+  "use strict";
+  if(document.documentElement.dataset.seoKind!=="home")return;
+  const nav=document.querySelector(".social-links");
+  if(!nav||nav.querySelector(".social-google-play"))return;
+  const a=document.createElement("a");
+  a.className="social-link social-google-play";
+  a.href="https://play.google.com/store/apps/dev?id=8553675474245310409";
+  a.target="_blank";
+  a.rel="noopener noreferrer";
+  a.setAttribute("aria-label","Google Play — Vladi MTV");
+  a.title="Google Play — Vladi MTV";
+  a.innerHTML='<span class="social-symbol" aria-hidden="true" style="background:#fff"><svg viewBox="0 0 24 24" width="21" height="21" focusable="false" aria-hidden="true"><path fill="#4285F4" d="M3.4 2.6C2.8 3 2.5 3.6 2.5 4.4v15.2c0 .8.3 1.4.9 1.8L13 12Z"/><path fill="#34A853" d="M3.4 2.6c.7-.5 1.5-.4 2.3 0L17 8 13 12Z"/><path fill="#EA4335" d="M3.4 21.4c.7.5 1.5.4 2.3 0L17 16 13 12Z"/><path fill="#FBBC04" d="m17 8 4.5 2.6c1.1.6 1.1 2.2 0 2.8L17 16l-4-4Z"/></svg></span><span class="social-name">Google Play</span>';
+  nav.append(a);
+})();
