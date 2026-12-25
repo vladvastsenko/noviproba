@@ -6,7 +6,7 @@ const releases = {
   pro:        { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.tarkastuspro", ios: null },
   site:       { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.tarkastussite", ios: null },
   mynest:     { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.mynest", ios: null },
-  renovateit: { state: "preparation", android: null, ios: null },
+  renovateit: { state: "available", android: "https://play.google.com/store/apps/details?id=fi.vladi.renovateit", ios: null },
   makeit:     { state: "unannounced", android: null, ios: null }
 };
 const keys = "skip apps support language heading1 heading2 intro browse suite suiteLink cloudCat cloudDesc proCat proDesc siteCat siteDesc life nestCat nestDesc renoCat renoDesc makeCat makeDesc details testing preparation unannounced available company".split(" ");
