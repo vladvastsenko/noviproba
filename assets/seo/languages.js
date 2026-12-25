@@ -150,3 +150,55 @@ if(fixed){
   a.innerHTML='<span class="social-symbol" aria-hidden="true" style="background:#fff"><svg viewBox="0 0 24 24" width="21" height="21" focusable="false" aria-hidden="true"><path fill="#4285F4" d="M3.4 2.6C2.8 3 2.5 3.6 2.5 4.4v15.2c0 .8.3 1.4.9 1.8L13 12Z"/><path fill="#34A853" d="M3.4 2.6c.7-.5 1.5-.4 2.3 0L17 8 13 12Z"/><path fill="#EA4335" d="M3.4 21.4c.7.5 1.5.4 2.3 0L17 16 13 12Z"/><path fill="#FBBC04" d="m17 8 4.5 2.6c1.1.6 1.1 2.2 0 2.8L17 16l-4-4Z"/></svg></span><span class="social-name">Google Play</span>';
   nav.append(a);
 })();
+
+// Matching social and developer-profile tiles at the top and bottom of app landing pages.
+(()=>{
+  "use strict";
+  const kind=document.documentElement.dataset.seoKind;
+  const selectors={suite:".hero .wrap > div:first-child",mynest:".hero-grid > div:first-child",renovateit:".hero .wrap > div:first-child",makeit:"main"};
+  if(!selectors[kind])return;
+  const profiles=[{"label":"TikTok","url":"https://www.tiktok.com/@vladi.fi","svg":"<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M14.4 3h3.1a5 5 0 0 0 5 4.8v3.1a8.1 8.1 0 0 1-5-1.6v7a6.1 6.1 0 1 1-6-6.1c.3 0 .7 0 1 .1v3.2a3 3 0 1 0 1.9 2.8V3Z\"/></svg>","background":"#121216"},{"label":"Instagram","url":"https://www.instagram.com/app.vladi.fi/","svg":"<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" focusable=\"false\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.2\" fill=\"currentColor\"/></svg>","background":"linear-gradient(135deg,#7252d1,#cc367f 55%,#ef9340)"},{"label":"YouTube","url":"https://www.youtube.com/@vladiapp-fi","svg":"<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" focusable=\"false\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"4\" fill=\"currentColor\"/><path d=\"m10 8.7 5.5 3.3-5.5 3.3Z\" fill=\"#ed2024\"/></svg>","background":"#ed2024"},{"label":"Facebook","url":"https://www.facebook.com/1482930808244614","svg":"<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M14.4 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.8-1.7H18V2.5a24 24 0 0 0-2.7-.2c-2.7 0-4.6 1.6-4.6 4.7v2.5h-3V13h3v9h3.7Z\"/></svg>","background":"#1877f2"},{"label":"Google Play — Vladi MTV","url":"https://play.google.com/store/apps/dev?id=8553675474245310409","svg":"<svg viewBox=\"0 0 24 24\" width=\"21\" height=\"21\" focusable=\"false\" aria-hidden=\"true\"><path fill=\"#4285F4\" d=\"M3.4 2.6C2.8 3 2.5 3.6 2.5 4.4v15.2c0 .8.3 1.4.9 1.8L13 12Z\"/><path fill=\"#34A853\" d=\"M3.4 2.6c.7-.5 1.5-.4 2.3 0L17 8 13 12Z\"/><path fill=\"#EA4335\" d=\"M3.4 21.4c.7.5 1.5.4 2.3 0L17 16 13 12Z\"/><path fill=\"#FBBC04\" d=\"m17 8 4.5 2.6c1.1.6 1.1 2.2 0 2.8L17 16l-4-4Z\"/></svg>","background":"#fff"}];
+  const css=document.createElement("style");
+  css.textContent=`
+    .vladi-profile-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;max-width:100%;position:relative}
+    .vladi-profile-links[data-position="bottom"]{justify-content:center;margin:0 auto 18px;padding:0 12px}
+    .vladi-profile-links[data-position="top"][data-app="makeit"]{justify-content:center;margin:0;padding:16px 5%}
+    .vladi-profile-link{box-sizing:border-box;display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;padding:5px!important;border:1px solid #6b819a66;border-radius:12px;background:#25476512;color:#fff;text-decoration:none!important;transition:background .18s,border-color .18s}
+    .vladi-profile-link:hover{background:#35629033;border-color:#587c9b}
+    .vladi-profile-link:focus-visible{outline:2px solid #2689d6;outline-offset:2px}
+    .vladi-profile-symbol{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:8px;color:#fff}
+    .vladi-profile-symbol svg{display:block;width:19px;height:19px;max-width:100%;margin:0;box-shadow:none}
+    .vladi-profile-link:last-child svg{width:21px;height:21px}
+    @media(max-width:350px){.vladi-profile-links{gap:5px}}
+  `;
+  document.head.append(css);
+  function row(position){
+    const holder=document.createElement("div");
+    holder.className="vladi-profile-links";
+    holder.dataset.position=position;
+    holder.dataset.app=kind;
+    holder.setAttribute("role","navigation");
+    holder.setAttribute("aria-label","Vladi MTV");
+    for(const profile of profiles){
+      const a=document.createElement("a");
+      a.className="vladi-profile-link";
+      a.href=profile.url;
+      a.target="_blank";
+      a.rel="noopener noreferrer";
+      a.setAttribute("aria-label",profile.label);
+      a.title=profile.label;
+      const symbol=document.createElement("span");
+      symbol.className="vladi-profile-symbol";
+      symbol.style.background=profile.background;
+      symbol.setAttribute("aria-hidden","true");
+      symbol.innerHTML=profile.svg;
+      a.append(symbol);
+      holder.append(a);
+    }
+    return holder;
+  }
+  const top=document.querySelector(selectors[kind]);
+  const footer=document.querySelector("footer");
+  if(top&&!top.querySelector('.vladi-profile-links[data-position="top"]'))top.prepend(row("top"));
+  if(footer&&!footer.querySelector('.vladi-profile-links[data-position="bottom"]'))footer.prepend(row("bottom"));
+})();
